@@ -1,14 +1,5 @@
 # Afzal Download Manager
 
-> **Personal-use rebrand.** Afzal Download Manager is a renamed fork of
-> [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)
-> by Ahmed Nefzaoui and its contributors, rebranded by Afzal for his
-> own use. All credit for the software itself goes to the original authors;
-> the code is unchanged apart from the name, branding and icon. It remains
-> free software under the **GNU General Public License v3.0 or later**
-> (see `LICENSE`), exactly like the original. Details of what was renamed —
-> and what was deliberately kept — are in [REBRAND.md](REBRAND.md).
-
 <p align="center">
   <img src="docs/images/logo.png" alt="Afzal Download Manager's logo" width="160">
 </p>
@@ -503,6 +494,15 @@ If ADM saves you time, a star on **this** repository is the quickest way to say 
 and it helps the next person find a free download manager.
 
 ## Licence and credits
+
+**Personal-use rebrand.** Afzal Download Manager is a renamed fork of
+[Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)
+by Ahmed Nefzaoui and its contributors, rebranded by Afzal for his
+own use. All credit for the software itself goes to the original authors;
+the code is unchanged apart from the name, branding and icon. It remains
+free software under the **GNU General Public License v3.0 or later**
+(see `LICENSE`), exactly like the original. Details of what was renamed —
+and what was deliberately kept — are in [REBRAND.md](REBRAND.md).
 
 Copyright (c) 2026 Ahmed Nefzaoui. Afzal Download Manager is free software under the
 [GNU General Public License, version 3](LICENSE) or (at your option) any later version.
