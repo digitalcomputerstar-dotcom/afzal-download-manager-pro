@@ -8242,6 +8242,9 @@ menu	Adwaita	Adwaita
 #. View → Theme: a style theme's name (Windows 7's glassy look), a name: keep "Aero" as written
 menu	Aero	Aero
 #. menu command in the main window
+#. View → Theme: ADM's own look, the default (its blue-teal brand theme); a name: keep "Afzal" as written
+menu	Afzal	Afzal
+#. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 menu	Afzal Download Manager &Home Page	Afzal Download Manager &Home Page
 #. menu command in the main window
@@ -8308,7 +8311,7 @@ menu	Check for &updates...	Check for &updates...
 #. the trailing ... means it opens a window: keep it
 menu	Choose a font &file...	Choose a font &file...
 #. menu command in the main window
-#. View → Theme: ADM's own look, the default (IDM's layout, Windows 11's controls)
+#. View → Theme: IDM's classic look (IDM's layout, Windows 11's controls)
 menu	Classic	Classic
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation

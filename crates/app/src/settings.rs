@@ -270,8 +270,8 @@ pub struct Settings {
     /// View → Always dark (#60): dark whatever the system says (a desktop that reports no
     /// preference, or a dark ADM on a light desktop).
     pub always_dark: bool,
-    /// The look (#45): a built-in theme's id ("classic", the default) or a theme file's name in
-    /// the data folder's `themes` folder (crate::themefile).
+    /// The look (#45): a built-in theme's id ("afzal", ADM's own theme, the default) or a theme
+    /// file's name in the data folder's `themes` folder (crate::themefile).
     pub theme: String,
     /// View → Draw with (#89): OpenGL or Direct3D (Windows only), used from the next start.
     /// None: ADM's default (`renderer::DEFAULT`), which may change.
@@ -722,7 +722,7 @@ impl Default for Settings {
             view: None,
             dark_mode_support: true,
             always_dark: false,
-            theme: "classic".into(),
+            theme: "afzal".into(),
             renderer: None,
             window_system: None,
             interface_size: 100,

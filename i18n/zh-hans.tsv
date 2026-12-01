@@ -10513,6 +10513,8 @@ menu	Adwaita	Adwaita
 #. View → Theme: a style theme's name (Windows 7's glassy look), a name: keep "Aero" as written
 #, machine
 menu	Aero	Aero
+#. View → Theme: ADM's own look, the default (its blue-teal brand theme); a name: keep "Afzal" as written
+menu	Afzal	Afzal
 #. menu command in the main window
 #. View → Draw with: a greyed note under the choices; the choice takes effect when ADM is started again
 #, machine
