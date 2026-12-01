@@ -424,8 +424,12 @@ mod tests {
             std::fs::write(f.join(format!("{name}.sig")), by.sign(text.as_bytes())).unwrap();
             lab.url(&format!("/files/{name}"))
         };
-        let gl = sum(b"fake opengl32 for ADM's tests\n");
-        let gallium = sum(b"fake gallium for ADM's tests\n");
+        // These two literals are the fixture archive's embedded file contents, byte for byte:
+        // their hashes are what the signed list below names, and the archive on disk
+        // (tests/fixtures/mesa-fixture.7z) still holds the upstream "MDM's tests" wording.
+        // They are fixture data, not branding — do not rename them without rebuilding the fixture.
+        let gl = sum(b"fake opengl32 for MDM's tests\n");
+        let gallium = sum(b"fake gallium for MDM's tests\n");
         let archive = sum(FIXTURE);
         let url = lab.url("/files/mesa.7z");
         let list_of = |seq: u64, archive: &[u8; 32], gl: [u8; 32]| {
@@ -462,7 +466,7 @@ mod tests {
         let folder = got.exe.parent().unwrap();
         assert_eq!(
             std::fs::read(folder.join("opengl32.dll")).unwrap(),
-            b"fake opengl32 for ADM's tests\n"
+            b"fake opengl32 for MDM's tests\n"
         );
         assert!(folder.join("libgallium_wgl.dll").is_file());
         let mut names: Vec<String> = std::fs::read_dir(folder)

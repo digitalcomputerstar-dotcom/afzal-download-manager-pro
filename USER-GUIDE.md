@@ -3,8 +3,8 @@
 *Ye guide aap ko batayegi ke Afzal Download Manager kaise kaam karta hai aur aap isay
 rozana kaise istemal kar sakte hain — bilkul asaan lafzon mein.*
 
-**Afzal Download Manager (ADM)** is a free download manager for Windows, Linux and
-macOS. It makes downloads faster, it never loses a download when your connection
+**Afzal Download Manager (ADM)** is a free download manager for Windows. It makes
+downloads faster, it never loses a download when your connection
 drops, and it can catch downloads straight from your browser. There are no ads, no
 trial and no account to make.
 
@@ -56,7 +56,7 @@ offers two small helper programs — **yt-dlp** (for video downloads) and
 **ffmpeg** (for joining video and sound). Let ADM install them when it asks;
 you only do this once.
 
-The v0.5.4 release is Windows-only; Linux and macOS builds will follow.
+ADM is Windows-only; there are no Linux or macOS builds.
 
 ## The browser extension — how downloads are caught
 

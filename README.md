@@ -144,18 +144,11 @@ warn the first time you run one: click **More info**, then **Run anyway**. Every
 release carries a `SHA256SUMS.txt`, so you can check that the files you downloaded
 are the ones that were published here.
 
-### Linux and macOS
+### Linux, macOS and Android
 
-The v0.5.4 release is Windows-only; Linux and macOS builds will follow.
-
-### On Android: a preview, built from source
-
-ADM runs on Android phones too, with its own interface laid out for a finger, downloads that go
-on in the background with their notifications, and links shared to it from other apps. It has
-its own web browser, with tabs, private tabs and an ad and tracker blocker that is on to begin
-with (Brave's adblock-rust over EasyList and EasyPrivacy, a shield per site to turn it off),
-whose downloads and videos go straight to ADM ([docs/android-browser.md](docs/android-browser.md)). It isn't
-in the releases yet: to try it now, build it from source ([android/README.md](android/README.md)).
+ADM is made for **Windows only**. There are no Linux, macOS or Android builds in this
+repository's releases, and none are planned: the Linux, macOS and Docker release jobs
+and the Android build workflows were removed in v0.5.8, at the maintainer's decision.
 
 ## 🌍 In your language
 
