@@ -11371,7 +11371,7 @@ menu	Stop Download	ଡାଉନଲୋଡ୍ ବନ୍ଦ କରନ୍ତୁ
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Support &ADM	ADM କୁ ସମର୍ଥନ କରନ୍ତୁ(&M)
+menu	Support AD&M	ADM କୁ ସମର୍ଥନ କରନ୍ତୁ(&M)
 #. menu command in the main window
 #. View menu: submenu choosing how the text is drawn (smooth or classic)
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation

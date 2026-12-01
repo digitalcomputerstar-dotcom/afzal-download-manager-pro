@@ -6085,7 +6085,7 @@ mod torrent_handler_tests {
     #[test]
     fn an_open_command_names_its_program() {
         let exe = r"C:\Program Files\Afzal Download Manager\misterdownloadmanager.exe";
-        let ours = r#""c:\program files\mister download manager\MisterDownloadManager.exe" "%1""#;
+        let ours = r#""c:\program files\afzal download manager\MisterDownloadManager.exe" "%1""#;
         assert!(super::runs_program(ours, exe));
         let other = r#""C:\Program Files\qBittorrent\qbittorrent.exe" "%1""#;
         assert!(!super::runs_program(other, exe));
@@ -6709,11 +6709,11 @@ mod default_apps_tests {
     fn the_settings_page_names_the_registration() {
         assert_eq!(
             default_apps_uri(false),
-            "ms-settings:defaultapps?registeredAppUser=Mister%20Download%20Manager"
+            "ms-settings:defaultapps?registeredAppUser=Afzal%20Download%20Manager"
         );
         assert_eq!(
             default_apps_uri(true),
-            "ms-settings:defaultapps?registeredAppMachine=Mister%20Download%20Manager"
+            "ms-settings:defaultapps?registeredAppMachine=Afzal%20Download%20Manager"
         );
     }
 
@@ -6974,7 +6974,7 @@ mod startup_tests {
         assert!(startup_outdated(&format!("\"{EXE}\""), exe));
         // Written by hand: unquoted, in another case, with other slashes.
         assert!(startup_outdated(
-            r"c:\program files\mister download manager\MISTERDOWNLOADMANAGER.EXE",
+            r"c:\program files\afzal download manager\MISTERDOWNLOADMANAGER.EXE",
             exe
         ));
         assert!(startup_outdated(

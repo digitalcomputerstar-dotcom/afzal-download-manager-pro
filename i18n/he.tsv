@@ -11212,7 +11212,7 @@ menu	Stop Download	עצור הורדה
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Support &ADM	תמוך ב-&ADM
+menu	Support AD&M	תמוך ב-&ADM
 #. menu command in the main window
 #. View menu: submenu choosing how the text is drawn (smooth or classic)
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation

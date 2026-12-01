@@ -11649,7 +11649,7 @@ impl App {
                 I("&About Afzal Download Manager", Cmd::About, true, false),
                 I("Tell a &friend", Cmd::TellFriend, true, false),
                 // ADM's, not IDM's: the creator's GitHub Sponsors page, asked for only.
-                I("Support &ADM", Cmd::Support, true, false),
+                I("Support AD&M", Cmd::Support, true, false),
             ],
         };
         // View → Theme (ADM's, #45), after Always dark; then Draw with (#89, #206), where wgpu is

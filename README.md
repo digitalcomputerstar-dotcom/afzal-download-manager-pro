@@ -19,13 +19,15 @@
 
 <p align="center">
   <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Windows-0b5fff?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDMuNWw4LjUtMS4ydjguMkgyek0xMS41IDIuMkwyMiAuOHY5LjdIMTEuNXpNMiAxMS41aDguNXY4LjJMMiAxOC41ek0xMS41IDExLjVIMjJ2OS43bC0xMC41LTEuNHoiLz48L3N2Zz4%3D" alt="Download for Windows" height="34"></a>
-  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest"><img src="https://img.shields.io/badge/Download%20for-macOS-0b5fff?style=flat-square&logo=apple&logoColor=white" alt="Download for macOS" height="34"></a>
-  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Linux-0b5fff?style=flat-square&logo=linux&logoColor=white" alt="Download for Linux" height="34"></a>
 </p>
 
 <p align="center">
-  🧩 <b>Browser extension:</b> ADM is not in the Chrome Web Store or Firefox Add-ons.
-  Install the extension <b>by hand</b> from the <code>-extension-chromium.zip</code> in every
+  🧩 <b>Browser extension:</b> ADM ships the original project's extension (same listing,
+  same ID): add it from the
+  <a href="https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp">Chrome Web Store</a>
+  or <a href="https://addons.mozilla.org/firefox/addon/mister-download-manager/">Firefox Add-ons</a>
+  — the store listings still carry the original <i>Mister Download Manager</i> name — or
+  install it <b>by hand</b> from the <code>-extension-chromium.zip</code> in every
   <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases">release</a> —
   it works the same in Chrome, Edge, Brave, Opera, Vivaldi and Helium, and in Firefox
   (<a href="USER-GUIDE.md#the-browser-extension--how-downloads-are-caught">how, step by step</a>).
@@ -36,7 +38,7 @@
 </p>
 
 <p align="center">
-  Windows 10 and 11 (x64, ARM64, 32-bit) · Linux (Ubuntu, Debian, Mint, Fedora, openSUSE, Arch and more; x86-64 and ARM64) · macOS (Apple Silicon and Intel, experimental)<br>
+  Windows 10 and 11 (x64, ARM64, 32-bit)<br>
   87 languages · no ads, no trial, no sign-up
 </p>
 
@@ -107,8 +109,6 @@ same files, both programs at their default settings ([how we measured](#the-benc
 
 <p align="center">
   <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Windows-0b5fff?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDMuNWw4LjUtMS4ydjguMkgyek0xMS41IDIuMkwyMiAuOHY5LjdIMTEuNXpNMiAxMS41aDguNXY4LjJMMiAxOC41ek0xMS41IDExLjVIMjJ2OS43bC0xMC41LTEuNHoiLz48L3N2Zz4%3D" alt="Download for Windows" height="34"></a>
-  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest"><img src="https://img.shields.io/badge/Download%20for-macOS-0b5fff?style=flat-square&logo=apple&logoColor=white" alt="Download for macOS" height="34"></a>
-  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Linux-0b5fff?style=flat-square&logo=linux&logoColor=white" alt="Download for Linux" height="34"></a>
 </p>
 
 On the [download page](https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest), pick
@@ -121,7 +121,7 @@ one:
 | `...-x64.zip` | You want the plain programs without an installer. |
 | `...-setup-arm64.exe`, `...-portable-arm64.zip`, `...-arm64.zip` | The same three for **Windows on ARM** (Snapdragon and other ARM PCs). |
 | `...-setup-x86.exe`, `...-portable-x86.zip`, `...-x86.zip` | The same three for **32-bit Windows 10**. There, choose your own ffmpeg in **Helpers** for the best video qualities: none is built for it that ADM can check. |
-| `...-extension-chromium.zip` | The browser extension (Chrome, Edge, Brave, Opera, Vivaldi — and Firefox by hand). ADM is not in the Chrome Web Store or Firefox Add-ons: unzip this file and load it by hand, as the [User Guide](USER-GUIDE.md#the-browser-extension--how-downloads-are-caught) shows. |
+| `...-extension-chromium.zip` | The browser extension (Chrome, Edge, Brave, Opera, Vivaldi — and Firefox by hand): unzip this file and load it by hand, as the [User Guide](USER-GUIDE.md#the-browser-extension--how-downloads-are-caught) shows — or add the same extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp) or [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/mister-download-manager/) (the listings carry the original name). |
 
 The ARM64 and 32-bit files come with every release from 0.6.0; **Check for updates** keeps each
 copy on its own processor's files.
@@ -144,42 +144,9 @@ warn the first time you run one: click **More info**, then **Run anyway**. Every
 release carries a `SHA256SUMS.txt`, so you can check that the files you downloaded
 are the ones that were published here.
 
-### On Linux
+### Linux and macOS
 
-ADM runs on Linux too, tested on Ubuntu 24.04, Debian 12 and Fedora with GNOME, KDE Plasma, Xfce
-and Cinnamon, on X11 and in Wayland sessions: the tray, dark mode, browser integration (Ubuntu's
-Snap Firefox included) and the packages' installs. Not there yet: screen readers (Orca) don't
-read its windows, and Flatpak browsers can't reach it ([more](docs/getting-started.md#on-linux)).
-Running downloads show their progress on ADM's icon in the dock (Ubuntu Dock, KDE Plasma and
-other docks that can show it), as they do on the Windows taskbar and in the macOS Dock.
-Up to version 0.2.4, the files' names end in `-experimental`.
-
-| File | For |
-| --- | --- |
-| `...-linux-x86_64.deb` | Ubuntu, Debian, Mint, Pop!_OS: `sudo apt install ./<file>.deb`. |
-| `...-linux-x86_64.rpm` | Fedora, openSUSE, RHEL: `sudo dnf install ./<file>.rpm`. |
-| `...-linux-x86_64.AppImage` | Any Linux. Make it executable and run it. |
-| `...-linux-x86_64.tar.gz` | The plain programs, for any distribution. |
-| `...-linux-arm64.*` | The same four for 64-bit ARM computers, from version 0.6.0 (built and tested on GitHub's ARM machines). |
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/main-linux-dark.webp">
-    <img src="docs/images/main-linux.webp" alt="Afzal Download Manager's main window on Ubuntu's GNOME desktop" width="620">
-  </picture>
-</p>
-
-### On a Mac? Be the first to try it
-
-Fresh builds for **macOS** (Apple Silicon and Intel) are on the same download page, marked
-`-experimental`: we haven't tried them on a Mac ourselves yet. Give them a go and
-[tell us how it went](https://github.com/anefzaoui/misterdownloadmanager/issues/new/choose); you'll
-help make them as solid as the Windows and Linux versions.
-
-| File | For |
-| --- | --- |
-| `...-macos-arm64-experimental.dmg` | Mac with Apple Silicon (M1 or later). Open it and drag ADM to Applications. The first time, right-click the app and choose **Open**. |
-| `...-macos-x86_64-experimental.dmg` | Mac with an Intel processor, the same way. |
+The v0.5.4 release is Windows-only; Linux and macOS builds will follow.
 
 ### On Android: a preview, built from source
 

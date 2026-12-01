@@ -1,4 +1,4 @@
-// Afzal Download Manager's remote control page (#141). Served by MDM itself; no other site is
+// Afzal Download Manager's remote control page (#141). Served by ADM itself; no other site is
 // reached. Every text shown goes through T() (the app's translations, /api/texts): the English
 // texts here are the catalog's keys (crates/app/src/remote.rs lists them for the catalog).
 'use strict';
@@ -95,7 +95,7 @@ function showPair() {
   $('summary').textContent = '';
   $('pair').hidden = false;
   if (!$('name').value) $('name').value = guessName();
-  // A code from the QR code MDM shows (#pair=12345678): filled in, never sent anywhere else.
+  // A code from the QR code ADM shows (#pair=12345678): filled in, never sent anywhere else.
   // The certificate's fingerprint after it (&fp=…) is for ADM's own app, which pins it.
   const m = /^#pair=(\d{8})(?:&fp=[0-9a-f]{64})?$/.exec(location.hash);
   if (m) { $('code').value = m[1].slice(0, 4) + ' ' + m[1].slice(4); history.replaceState(null, '', location.pathname); }
@@ -120,10 +120,10 @@ $('pair-form').addEventListener('submit', async (ev) => {
     showMain();
   } catch (e) {
     if (e.code === 'wrong-code' && e.body && e.body.left > 0) err.textContent = F('Wrong code. Tries left: {n}', { n: e.body.left });
-    else if (e.code === 'wrong-code') err.textContent = T('Wrong code. Show a new code in MDM and try again.');
-    else if (e.code === 'no-code') err.textContent = T('MDM shows no code now. Click Pair a device there first.');
+    else if (e.code === 'wrong-code') err.textContent = T('Wrong code. Show a new code in ADM and try again.');
+    else if (e.code === 'no-code') err.textContent = T('ADM shows no code now. Click Pair a device there first.');
     else if (e.code === 'too-soon') err.textContent = T('Wait a moment, then try again.');
-    else err.textContent = T('MDM does not answer. Check that it is running and on the same network.');
+    else err.textContent = T('ADM does not answer. Check that it is running and on the same network.');
   }
 });
 
@@ -154,7 +154,7 @@ async function refresh() {
   } catch (e) {
     if (e.code === 'not-paired') return;
     failures++;
-    $('offline').textContent = T('MDM does not answer. Trying again...');
+    $('offline').textContent = T('ADM does not answer. Trying again...');
     $('offline').hidden = false;
   }
   schedule();
@@ -257,7 +257,7 @@ async function toggle(id) {
   if (!x) return;
   try {
     await act(x.status === 'Downloading' ? 'pause' : 'start', [x.id]);
-  } catch (e) { toast(T('MDM could not do it.'), true); }
+  } catch (e) { toast(T('ADM could not do it.'), true); }
   refresh();
 }
 
@@ -278,13 +278,13 @@ $('confirm').addEventListener('close', async () => {
   try {
     if (x.status === 'Downloading') await act('pause', [x.id]);
     const j = await act($('confirm-file').checked ? 'delete' : 'remove', [x.id]);
-    if (j.skipped && j.skipped.length) toast(T('MDM could not do it.'), true);
-  } catch (e) { toast(T('MDM could not do it.'), true); }
+    if (j.skipped && j.skipped.length) toast(T('ADM could not do it.'), true);
+  } catch (e) { toast(T('ADM could not do it.'), true); }
   refresh();
 });
 
 async function queueAction(name, start) {
-  try { await api('queue', { json: { name, start } }); } catch (e) { toast(T('MDM could not do it.'), true); }
+  try { await api('queue', { json: { name, start } }); } catch (e) { toast(T('ADM could not do it.'), true); }
   refresh();
 }
 
@@ -333,15 +333,15 @@ $('add').addEventListener('submit', async (ev) => {
     } else {
       j = await api('add', { json: { url, category, queue, start } });
     }
-    toast(j && j.pending ? T('Added. MDM is reading the torrent: it joins the list in a moment.') : T('Added.'));
+    toast(j && j.pending ? T('Added. ADM is reading the torrent: it joins the list in a moment.') : T('Added.'));
     $('url').value = '';
     $('file').value = '';
     chosenFile = null;
     $('file-name').hidden = true;
   } catch (e) {
-    if (e.code === 'unsupported') toast(T('MDM cannot download this address.'), true);
+    if (e.code === 'unsupported') toast(T('ADM cannot download this address.'), true);
     else if (e.code === 'not-a-torrent') toast(T('This is not a torrent file.'), true);
-    else if (e.code !== 'not-paired') toast(T('MDM could not add it.'), true);
+    else if (e.code !== 'not-paired') toast(T('ADM could not add it.'), true);
   } finally {
     button.disabled = false;
   }

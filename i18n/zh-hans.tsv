@@ -10934,7 +10934,7 @@ menu	Stop	停止
 menu	Stop Download	停止下载
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
-menu	Support &ADM	赞助 ADM(&M)
+menu	Support AD&M	赞助 ADM(&M)
 #. menu command in the main window
 #. View menu: submenu choosing how the text is drawn (smooth or classic)
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation

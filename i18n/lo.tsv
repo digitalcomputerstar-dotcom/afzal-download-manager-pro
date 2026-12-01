@@ -11342,7 +11342,7 @@ menu	Stop Download	ຢຸດດາວໂຫຼດ
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Support &ADM	ສະໜັບສະໜູນ &ADM
+menu	Support AD&M	ສະໜັບສະໜູນ &ADM
 #. menu command in the main window
 #. View menu: submenu choosing how the text is drawn (smooth or classic)
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
