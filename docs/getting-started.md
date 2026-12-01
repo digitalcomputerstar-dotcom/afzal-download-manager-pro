@@ -8,7 +8,7 @@ ARM64): see [On Linux](#on-linux). Builds for macOS are new and still experiment
 
 ## Choose a download
 
-Every version is on the [Releases](https://github.com/anefzaoui/misterdownloadmanager/releases) page. For Windows there are three files:
+Every version is on the [Releases](https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases) page. For Windows there are three files:
 
 | File | What it is |
 |---|---|
@@ -26,16 +26,10 @@ version 0.6.0, each comes for two more kinds of PC too, with the processor in it
 
 **Help → Check for updates** updates each copy to the files for its own processor.
 
-### With WinGet
+### WinGet and app stores
 
-ADM is also in [WinGet](https://learn.microsoft.com/windows/package-manager/winget/), Windows' package manager. In a terminal, the first line installs ADM and the second updates it to the latest version:
-
-```
-winget install AhmedNefzaoui.MisterDownloadManager
-winget upgrade AhmedNefzaoui.MisterDownloadManager
-```
-
-WinGet downloads the setup and installs ADM without the setup's questions.
+This edition of ADM is **not** on WinGet or in any app store. Install it only from
+this repository's Releases page (above) — any other copy did not come from here.
 
 ### On Linux
 
@@ -147,9 +141,9 @@ Browser integration is set up by ADM itself at each start (the browsers installe
    - **Create a desktop shortcut** (off unless you tick it)
 5. Click **Install**, then **Finish** to start ADM.
 
-If ADM is already running, the setup asks it to save and close first. To update, use **Help → Check for updates → Update now**, or run the setup of the new version (or update with [WinGet](#with-winget)); your list and settings stay.
+If ADM is already running, the setup asks it to save and close first. To update, use **Help → Check for updates → Update now**, or run the setup of the new version; your list and settings stay.
 
-Browser integration needs one more step in each browser: adding the extension. In Firefox, click **Add to Firefox** on [its page on addons.mozilla.org](https://addons.mozilla.org/firefox/addon/mister-download-manager/); in Chrome, Edge, Brave, Opera and Vivaldi, **Add to Chrome** on [its page in the Chrome Web Store](https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp). [Browser integration](browser-integration.md) shows how.
+Browser integration needs one more step in each browser: adding the extension. This edition's extension is not in the Chrome Web Store or Firefox Add-ons: download the `-extension-chromium.zip` from this repository's Releases page and load it by hand, as [Browser integration](browser-integration.md) and the [User Guide](../USER-GUIDE.md#the-browser-extension--how-downloads-are-caught) show.
 
 ### Uninstall
 

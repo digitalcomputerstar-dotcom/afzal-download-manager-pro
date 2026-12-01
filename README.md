@@ -15,35 +15,24 @@
 
 <h3 align="center">Downloads faster than IDM. Free, forever.</h3>
 
-<p align="center">🌐 <a href="https://misterdownloadmanager.com"><b>misterdownloadmanager.com</b></a>: the official website, with the downloads, help and news. Liked ADM? <a href="https://misterdownloadmanager.com/#rate">Rate it there</a>, one to five stars.</p>
+<p align="center">📖 <b>New here?</b> Start with the <a href="USER-GUIDE.md"><b>User Guide</b></a> — what ADM is, how it works and how to install it, in simple words.</p>
 
 <p align="center">
-  <a href="https://github.com/anefzaoui/misterdownloadmanager/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Windows-0b5fff?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDMuNWw4LjUtMS4ydjguMkgyek0xMS41IDIuMkwyMiAuOHY5LjdIMTEuNXpNMiAxMS41aDguNXY4LjJMMiAxOC41ek0xMS41IDExLjVIMjJ2OS43bC0xMC41LTEuNHoiLz48L3N2Zz4%3D" alt="Download for Windows" height="34"></a>
-  <a href="https://github.com/anefzaoui/misterdownloadmanager/releases/latest"><img src="https://img.shields.io/badge/Download%20for-macOS-0b5fff?style=flat-square&logo=apple&logoColor=white" alt="Download for macOS" height="34"></a>
-  <a href="https://github.com/anefzaoui/misterdownloadmanager/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Linux-0b5fff?style=flat-square&logo=linux&logoColor=white" alt="Download for Linux" height="34"></a>
+  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Windows-0b5fff?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDMuNWw4LjUtMS4ydjguMkgyek0xMS41IDIuMkwyMiAuOHY5LjdIMTEuNXpNMiAxMS41aDguNXY4LjJMMiAxOC41ek0xMS41IDExLjVIMjJ2OS43bC0xMC41LTEuNHoiLz48L3N2Zz4%3D" alt="Download for Windows" height="34"></a>
+  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest"><img src="https://img.shields.io/badge/Download%20for-macOS-0b5fff?style=flat-square&logo=apple&logoColor=white" alt="Download for macOS" height="34"></a>
+  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Linux-0b5fff?style=flat-square&logo=linux&logoColor=white" alt="Download for Linux" height="34"></a>
 </p>
 
 <p align="center">
-  🧩 <b>Browser extension:</b><br>
-  <a href="https://addons.mozilla.org/firefox/addon/mister-download-manager/"><img src="https://img.shields.io/badge/Add%20to-Firefox-0b5fff?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="Add to Firefox" height="34"></a>
-  <a href="https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp"><img src="https://img.shields.io/badge/Add%20to-Chrome-0b5fff?style=flat-square&logo=googlechrome&logoColor=white" alt="Add to Chrome" height="34"></a><br>
-  <sub>The Chrome Web Store's is for
-  <img src="docs/images/browsers/edge.png" width="16" height="16" alt=""> Edge,
-  <img src="docs/images/browsers/brave.png" width="16" height="16" alt=""> Brave,
-  <img src="docs/images/browsers/opera.png" width="16" height="16" alt=""> Opera, Vivaldi and Helium too (<a href="docs/browser-integration.md">how</a>).</sub>
+  🧩 <b>Browser extension:</b> ADM is not in the Chrome Web Store or Firefox Add-ons.
+  Install the extension <b>by hand</b> from the <code>-extension-chromium.zip</code> in every
+  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases">release</a> —
+  it works the same in Chrome, Edge, Brave, Opera, Vivaldi and Helium, and in Firefox
+  (<a href="USER-GUIDE.md#the-browser-extension--how-downloads-are-caught">how, step by step</a>).
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/TATDxWuu4Q8"><img src="docs/images/film-thumb.webp" alt="Afzal Download Manager film, 1:09, plays on YouTube" width="880"></a>
-</p>
-
-<p align="center">
-  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/daily?language=Rust" alt="Afzal Download Manager on Trendshift: number 1 Rust repository of the day" width="200" height="44"></a>
-  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/weekly?language=Rust" alt="Afzal Download Manager on Trendshift: number 1 Rust repository of the week" width="200" height="44"></a><br>
-  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/weekly" alt="Afzal Download Manager on Trendshift: number 3 repository of the week, all languages" width="200" height="44"></a>
-  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/daily" alt="Afzal Download Manager on Trendshift: number 4 repository of the day, all languages" width="200" height="44"></a><br>
-  <a href="https://github.com/anefzaoui/misterdownloadmanager/stargazers"><img src="https://img.shields.io/github/stars/anefzaoui/misterdownloadmanager?style=social&label=Star%20MDM" alt="Star Afzal Download Manager on GitHub" height="28"></a><br>
-  <sub>⭐ <b>Like it? Give it a star.</b> ADM has no ads and no marketing budget: stars are how people find it.</sub>
+  <sub>⭐ <b>Like it? Give this repository a star.</b> It helps other people find it.</sub>
 </p>
 
 <p align="center">
@@ -61,24 +50,30 @@
 </table>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/main-dark.webp">
-    <img src="docs/images/main-light.webp" alt="Afzal Download Manager's main window: categories, toolbar and a list of downloads" width="920">
-  </picture>
+  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest"><img src="https://img.shields.io/github/v/release/digitalcomputerstar-dotcom/afzal-download-manager-pro?logo=github" alt="Latest release of Afzal Download Manager"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-0b5fff?logo=gnu" alt="GPL-3.0 license"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/anefzaoui/misterdownloadmanager/releases/latest"><img src="https://img.shields.io/github/v/release/anefzaoui/misterdownloadmanager?logo=github" alt="Latest release"></a>
-  <a href="https://github.com/anefzaoui/misterdownloadmanager/releases"><img src="https://img.shields.io/github/downloads/anefzaoui/misterdownloadmanager/total?logo=github" alt="Downloads"></a>
-  <a href="https://github.com/anefzaoui/misterdownloadmanager/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/anefzaoui/misterdownloadmanager/ci.yml?logo=github&label=ci" alt="CI"></a>
-  <a href="https://github.com/anefzaoui/misterdownloadmanager/stargazers"><img src="https://img.shields.io/github/stars/anefzaoui/misterdownloadmanager?logo=github" alt="GitHub stars"></a>
-  <a href="https://addons.mozilla.org/firefox/addon/mister-download-manager/"><img src="https://img.shields.io/amo/v/mister-download-manager?logo=firefoxbrowser&label=Firefox%20add-on" alt="Firefox add-on"></a>
-  <a href="https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp"><img src="https://img.shields.io/chrome-web-store/v/ejoleppdfgjdndddcjoehopknmlglojp?logo=googlechrome&label=Chrome%20Web%20Store" alt="Chrome Web Store"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/anefzaoui/misterdownloadmanager" alt="GPL-3.0 license"></a>
-</p>
+| 🚀 [Download](#download) | ⚡ [Why switch](#why-switch-from-idm) | 🖼️ [Screenshots](#screenshots) | ✨ [Getting started](docs/getting-started.md) | 📖 [User Guide](USER-GUIDE.md) | 📜 [Help and tutorials](docs/README.md) |
+| --- | --- | --- | --- | --- | --- |
 
-| 🚀 [Download](#download) | ⚡ [Why switch](#why-switch-from-idm) | 🖼️ [Screenshots](#screenshots) | ✨ [Getting started](docs/getting-started.md) | 📜 [Help and tutorials](docs/README.md) |
-| --- | --- | --- | --- | --- |
+## How it works
+
+- **Faster downloads:** ADM splits each file into parts and downloads several parts at
+  the same time, re-balancing them until the last byte.
+- **Nothing is lost:** if the connection drops or the computer restarts, Resume
+  continues the download from where it stopped — never from zero.
+- **Your browser hands downloads to ADM:** with the ADM extension, a click on a
+  download link in Chrome, Edge, Firefox, Brave, Opera or Vivaldi opens in ADM,
+  with your sign-in from that site.
+- **Videos and torrents too:** paste a video page's address and pick a quality;
+  paste a magnet link or open a `.torrent` file — all in the same list.
+- **You stay in control:** categories with their own folders, queues and a
+  scheduler for overnight downloads, and a speed limiter when you need your
+  connection for something else.
+
+New to ADM? The **[📖 User Guide](USER-GUIDE.md)** explains all of this step by
+step, in simple words.
 
 ## Why switch from IDM?
 
@@ -111,12 +106,12 @@ same files, both programs at their default settings ([how we measured](#the-benc
 ## Download
 
 <p align="center">
-  <a href="https://github.com/anefzaoui/misterdownloadmanager/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Windows-0b5fff?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDMuNWw4LjUtMS4ydjguMkgyek0xMS41IDIuMkwyMiAuOHY5LjdIMTEuNXpNMiAxMS41aDguNXY4LjJMMiAxOC41ek0xMS41IDExLjVIMjJ2OS43bC0xMC41LTEuNHoiLz48L3N2Zz4%3D" alt="Download for Windows" height="34"></a>
-  <a href="https://github.com/anefzaoui/misterdownloadmanager/releases/latest"><img src="https://img.shields.io/badge/Download%20for-macOS-0b5fff?style=flat-square&logo=apple&logoColor=white" alt="Download for macOS" height="34"></a>
-  <a href="https://github.com/anefzaoui/misterdownloadmanager/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Linux-0b5fff?style=flat-square&logo=linux&logoColor=white" alt="Download for Linux" height="34"></a>
+  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Windows-0b5fff?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDMuNWw4LjUtMS4ydjguMkgyek0xMS41IDIuMkwyMiAuOHY5LjdIMTEuNXpNMiAxMS41aDguNXY4LjJMMiAxOC41ek0xMS41IDExLjVIMjJ2OS43bC0xMC41LTEuNHoiLz48L3N2Zz4%3D" alt="Download for Windows" height="34"></a>
+  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest"><img src="https://img.shields.io/badge/Download%20for-macOS-0b5fff?style=flat-square&logo=apple&logoColor=white" alt="Download for macOS" height="34"></a>
+  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest"><img src="https://img.shields.io/badge/Download%20for-Linux-0b5fff?style=flat-square&logo=linux&logoColor=white" alt="Download for Linux" height="34"></a>
 </p>
 
-On the [download page](https://github.com/anefzaoui/misterdownloadmanager/releases/latest), pick
+On the [download page](https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest), pick
 one:
 
 | File | Choose it when |
@@ -126,7 +121,7 @@ one:
 | `...-x64.zip` | You want the plain programs without an installer. |
 | `...-setup-arm64.exe`, `...-portable-arm64.zip`, `...-arm64.zip` | The same three for **Windows on ARM** (Snapdragon and other ARM PCs). |
 | `...-setup-x86.exe`, `...-portable-x86.zip`, `...-x86.zip` | The same three for **32-bit Windows 10**. There, choose your own ffmpeg in **Helpers** for the best video qualities: none is built for it that ADM can check. |
-| `...-extension-chromium.zip` | You want to add the browser extension by hand (Chrome, Edge, Brave, Opera, Vivaldi). From the stores is easier: [Add to Chrome](https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp), [Add to Firefox](https://addons.mozilla.org/firefox/addon/mister-download-manager/). |
+| `...-extension-chromium.zip` | The browser extension (Chrome, Edge, Brave, Opera, Vivaldi — and Firefox by hand). ADM is not in the Chrome Web Store or Firefox Add-ons: unzip this file and load it by hand, as the [User Guide](USER-GUIDE.md#the-browser-extension--how-downloads-are-caught) shows. |
 
 The ARM64 and 32-bit files come with every release from 0.6.0; **Check for updates** keeps each
 copy on its own processor's files.
@@ -135,36 +130,19 @@ copy on its own processor's files.
 > Windows may say *"Windows protected your PC"* the first time, because this early version isn't
 > code-signed yet. Click **More info**, then **Run anyway**.
 >
-> Your antivirus flags it? See [My antivirus flags ADM](https://misterdownloadmanager.com/help/troubleshooting.html#antivirus): how to check that your copy is ours, and report the false alarm.
+> Your antivirus flags it? See [Troubleshooting](docs/troubleshooting.md): how to check that your copy is the one from this repository's releases, and report the false alarm.
 
-Or with [WinGet](https://learn.microsoft.com/windows/package-manager/winget/), Windows' package
-manager: in a terminal, the first line installs ADM and the second updates it.
+ADM is **not** on WinGet or in any app store. The only official download is this
+repository's [Releases page](https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest) —
+any other copy did not come from here.
 
-```
-winget install AhmedNefzaoui.MisterDownloadManager
-winget upgrade AhmedNefzaoui.MisterDownloadManager
-```
 
-Or from [SourceForge](https://sourceforge.net/projects/mister-download-manager.mirror/), an
-automatic, exact copy of the GitHub releases (SourceForge shows ads around its downloads), where
-ADM has SourceForge's *Users Love Us* award:
+### Code signing
 
-<p align="center">
-  <a href="https://sourceforge.net/projects/mister-download-manager.mirror/files/latest/download"><img align="middle" src="https://a.fsdn.com/con/app/sf-download-button" srcset="https://a.fsdn.com/con/app/sf-download-button?button_size=2x 2x" alt="Download Afzal Download Manager from SourceForge" width="276" height="48"></a>
-  &nbsp;&nbsp;
-  <a href="https://sourceforge.net/projects/mister-download-manager.mirror/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="website/assets/badges/sourceforge-users-love-us-dark.svg">
-    <img align="middle" src="website/assets/badges/sourceforge-users-love-us.svg" alt="SourceForge's Users Love Us award for Afzal Download Manager" width="96" height="96">
-  </picture></a>
-  <br>
-  <a href="https://sourceforge.net/projects/mister-download-manager.mirror/files/"><img src="https://img.shields.io/sourceforge/dt/mister-download-manager?logo=sourceforge&label=downloads%20from%20SourceForge" alt="Downloads from SourceForge"></a>
-</p>
-
-### Code signing policy
-
-Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
-Which Windows files are signed, who reviews and approves them, and what ADM sends over the
-network: [code signing policy](https://misterdownloadmanager.com/code-signing-policy.html).
+The builds in this repository's releases are **not code-signed**, so Windows may
+warn the first time you run one: click **More info**, then **Run anyway**. Every
+release carries a `SHA256SUMS.txt`, so you can check that the files you downloaded
+are the ones that were published here.
 
 ### On Linux
 
@@ -312,32 +290,8 @@ right-to-left window.
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td width="50%"><img src="docs/images/video-button-youtube.webp" alt="The Download video button over a YouTube video in Chrome"><br><sub><b>One click on YouTube</b>: the Download video button appears with the video.</sub></td>
-    <td width="50%"><img src="docs/images/video-button-page.webp" alt="The Download video button over a video file playing in Chrome"><br><sub><b>Any video on any page</b>: drag the button where you like, it stays there.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/images/progress.webp" alt="Progress window"><br><sub><b>Watch it fly</b>: every connection's share of the file, live speed and time left.</sub></td>
-    <td width="50%"><img src="docs/images/main-dark.webp" alt="Dark mode"><br><sub><b>Dark mode</b> that follows Windows.</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/images/add-url.webp" alt="Add URL"><br><sub><b>Add a download</b>: paste a link, or let ADM catch it from your browser.</sub></td>
-    <td><img src="docs/images/add-torrent.webp" alt="Add torrent"><br><sub><b>Torrents and magnet links</b>: pick the files you want, skip the rest.</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/images/progress-torrent.webp" alt="A torrent's progress window"><br><sub><b>A torrent's progress</b>: its files, peers, trackers and pieces, in tabs.</sub></td>
-    <td><img src="docs/images/progress-video.webp" alt="A video's progress window"><br><sub><b>A video's progress</b>: speed and time left while yt-dlp brings it in.</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/images/language-picker.webp" alt="Language picker"><br><sub><b>87 languages</b>, chosen by flag on the first start.</sub></td>
-    <td><img src="docs/images/arabic-main.webp" alt="Arabic interface"><br><sub><b>Right to left</b> for Arabic, Hebrew, Persian, Urdu and Uyghur.</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/images/scheduler.webp" alt="Scheduler"><br><sub><b>Download overnight</b>: queues that start and stop on their own.</sub></td>
-    <td><img src="docs/images/options-connection.webp" alt="Options"><br><sub><b>Options</b> where you expect them, every control working.</sub></td>
-  </tr>
-</table>
+Screenshots of the Afzal Download Manager edition will be added here. Until then,
+the [User Guide](USER-GUIDE.md) describes every screen in words.
 
 ## What it does
 
@@ -350,7 +304,7 @@ right-to-left window.
   Properties change its own headers, proxy and connections, and ADM checks it is still the same
   file before it goes on ([how](docs/connections-and-speed.md#site-rules)).
 - **Catches downloads from Firefox, Chrome, Edge, Brave, Opera, Vivaldi and Helium** (the
-  extension is on Firefox Add-ons and the Chrome Web Store), and gives them back to the browser
+  extension is installed by hand from the release's extension zip), and gives them back to the browser
   when ADM isn't running. Its toolbar button finds **all the images on a page**, at the largest
   size the page lists, filtered by size and type, and sends them to the Link grabber; the
   right-click menu's **Download all links** brings the page's pictures too, hidden until you ask.
@@ -583,23 +537,10 @@ shows what each one did.
 </p>
 <!-- contributors:end -->
 
-## ⭐ Star history
+## ⭐ Star this repository
 
-If ADM saves you time, a star is the quickest way to say so, and it helps the next person find
-a free download manager. [Star it on GitHub](https://github.com/anefzaoui/misterdownloadmanager/stargazers).
-
-<a href="https://star-history.com/#anefzaoui/misterdownloadmanager&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=anefzaoui/misterdownloadmanager&type=Date&theme=dark">
-    <img src="https://api.star-history.com/svg?repos=anefzaoui/misterdownloadmanager&type=Date" alt="Afzal Download Manager's GitHub stars over time" width="600">
-  </picture>
-</a>
-
-## Support ADM
-
-ADM is free and always will be. If it saves you time, you can support its creator on
-[GitHub Sponsors](https://github.com/sponsors/anefzaoui). It's optional: nothing in the app
-changes or unlocks, and there is no paid edition.
+If ADM saves you time, a star on **this** repository is the quickest way to say so,
+and it helps the next person find a free download manager.
 
 ## Licence and credits
 

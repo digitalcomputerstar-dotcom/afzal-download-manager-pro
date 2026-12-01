@@ -105,7 +105,7 @@ On Windows, ADM draws its windows with Direct3D 12; on Linux and macOS, with Ope
 
 ## The setup or ADM won't start
 
-- If Windows says **Windows protected your PC**, click **More info**, check that the file is `MisterDownloadManager-<version>-setup.exe` from the [Releases](https://github.com/anefzaoui/misterdownloadmanager/releases) page, then click **Run anyway**.
+- If Windows says **Windows protected your PC**, click **More info**, check that the file is `MisterDownloadManager-<version>-setup.exe` from the [Releases](https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases) page, then click **Run anyway**.
 - ADM runs only once. Starting it again brings the running copy's window to the front. If nothing appears, look for ADM's icon in the notification area.
 - **Linux, from the AppImage or the tar.gz:** if the system lacks a library ADM's window needs (such as `libxkbcommon-x11`), ADM names it on the terminal and in a message box, with the command that installs it (`sudo apt install libxkbcommon-x11-0`, or your distribution's). The .deb and .rpm bring these libraries themselves. In a Wayland session ADM opens its window on Wayland instead.
 - **Linux, the first start is slow:** ADM looks up the system's fonts for every script once, all together, while it starts (fontconfig); a first start on a busy computer can take a few seconds more. Install your distribution's Noto fonts if some scripts or symbols show as boxes.
@@ -116,9 +116,9 @@ It is most likely a false alarm. Some antivirus programs judge a program they do
 
 **Check that your copy is ours:**
 
-1. Download ADM only from [misterdownloadmanager.com](https://misterdownloadmanager.com/download.html) or [GitHub Releases](https://github.com/anefzaoui/misterdownloadmanager/releases).
+1. Download ADM only from this repository's [GitHub Releases](https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases).
 2. Get your file's SHA-256 checksum, with the downloaded file's name in place of `<file>`: on Windows, in PowerShell, `Get-FileHash <file>`; on Linux, `sha256sum <file>`; on macOS, `shasum -a 256 <file>`.
-3. Compare it with the same file's line in that release's `SHA256SUMS.txt` (capital or small letters don't matter). To be sure the list itself is ours, check its signature, `SHA256SUMS.txt.sig`, with ADM's release key: see [Check your download](https://misterdownloadmanager.com/download.html#check-your-download).
+3. Compare it with the same file's line in that release's `SHA256SUMS.txt` (capital or small letters don't matter).
 
 If they match, it is the file we published. ADM is open source and built in public: every release is built from the [public source code](https://github.com/anefzaoui/misterdownloadmanager) by GitHub Actions, on GitHub's servers, with [every build's log](https://github.com/anefzaoui/misterdownloadmanager/actions) there to see, so anyone can read what went into it and build it again.
 
@@ -164,7 +164,7 @@ When there is one, **Update now** downloads it, checks it, puts it in place and 
 | Linux, the .deb or .rpm | Opens the checked package in your system's package installer, which asks for your password. |
 | Linux, another package manager's package (pacman, ...) | Nothing: the window says so, and your system's updates bring the new version. |
 
-ADM installs an update only when the release's list of checksums is signed by ADM's release key and the file matches it; anything else is refused, and **Download** opens the [Releases](https://github.com/anefzaoui/misterdownloadmanager/releases) page instead. Updating this way starts with version 0.2.1: earlier versions open the Releases page.
+ADM installs an update only when the release's list of checksums is signed by ADM's release key and the file matches it; anything else is refused, and **Download** opens the [Releases](https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases) page instead. Updating this way starts with version 0.2.1: earlier versions open the Releases page.
 
 ADM asks GitHub's API for the newest version (of ADM, and of yt-dlp). GitHub answers 60 such questions an hour for each internet address, so on a network many people share (a mobile or home internet provider that puts many customers behind one address, a campus, an office) others can use them up. ADM then reads GitHub's ordinary release pages instead, with the same checks of what it downloads. If GitHub refuses those too, the window says **api.github.com refused the request (403 Forbidden): too many requests from your network for now**: try again in an hour, or from another network.
 

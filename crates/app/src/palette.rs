@@ -8,7 +8,7 @@
 //!   sizes, row heights). Where a window puts its controls stays the window's layout.
 //! - [`IconStyle`]: how the toolbar's and Options' outline icons are inked.
 //!
-//! [`CLASSIC`] is ADM's own look (IDM's classic layout, Windows 11 controls, accent #0078D4),
+//! [`CLASSIC`] is ADM's own look (IDM's classic layout, Windows 11 controls, accent #0B5FFF (ADM's blue-teal brand)),
 //! written out with the exact values the painters had before themes: the default, unchanged.
 
 use std::borrow::Cow;
@@ -36,19 +36,19 @@ pub struct Segments {
 
 /// The classic bar, measured from IDM's (spec "Segment bar"), as (missing, done, start) rows.
 const SEG_ROWS: [(u32, u32, u32); 13] = [
-    (0xfafafc, 0xbfc6f3, 0xf67566),
-    (0xf7f8fa, 0xa4aae7, 0xf46a5e),
-    (0xf5f6fa, 0x898edd, 0xf25e56),
-    (0xf2f4f9, 0x7176d3, 0xef514c),
-    (0xecf0f6, 0x686bcf, 0xea4240),
-    (0xdbe0ee, 0x1a3cb7, 0xbb0205),
-    (0xdce1f0, 0x0f43b8, 0xbe0205),
-    (0xdee3f1, 0x1155bf, 0xc60b09),
-    (0xdfe4f1, 0x1267c7, 0xd21913),
-    (0xe1e5f1, 0x117acd, 0xde281b),
-    (0xe2e7f3, 0x128ed6, 0xeb3724),
-    (0xe4e8f4, 0x1aafe3, 0xf1462c),
-    (0xe6e9f5, 0x2dd3f1, 0xf64f30),
+    (0xfafafc, 0xC7D6FB, 0xf67566),
+    (0xf7f8fa, 0xA9BEF8, 0xf46a5e),
+    (0xf5f6fa, 0x84A5F5, 0xf25e56),
+    (0xf2f4f9, 0x5F8BF2, 0xef514c),
+    (0xecf0f6, 0x3F74EC, 0xea4240),
+    (0xdbe0ee, 0x0B5FFF, 0xbb0205),
+    (0xdce1f0, 0x0A6FE8, 0xbe0205),
+    (0xdee3f1, 0x0782D6, 0xc60b09),
+    (0xdfe4f1, 0x0494C4, 0xd21913),
+    (0xe1e5f1, 0x00A3B4, 0xde281b),
+    (0xe2e7f3, 0x00B0A6, 0xeb3724),
+    (0xe4e8f4, 0x00BE9B, 0xf1462c),
+    (0xe6e9f5, 0x00C2A8, 0xf64f30),
 ];
 
 const fn hex(v: u32) -> Color32 {
@@ -172,156 +172,156 @@ macro_rules! palette {
 
 palette! {
     // ---- window and text ----
-    window: "window", "Windows' and dialogs' background" = grey(0x39), grey(0xf0);
-    text: "text", "Text and glyphs" = grey(0xff), grey(0x00);
-    text_disabled: "text.disabled", "Disabled text, the one grey of every greyed control and label" = grey(0x8a), grey(0x8a);
+    window: "window", "Windows' and dialogs' background" = rgb(0x0D, 0x15, 0x26), rgb(0xEE, 0xF3, 0xFB);
+    text: "text", "Text and glyphs" = grey(0xff), rgb(0x0A, 0x16, 0x33);
+    text_disabled: "text.disabled", "Disabled text, the one grey of every greyed control and label" = rgb(0x7E, 0x8D, 0xA6), rgb(0x8A, 0x99, 0xB5);
     // Dark: #ababab, 4.5:1 on the dark tab page (#a0a0a0 was 4.0:1 there, 4.4:1 on the window).
-    muted: "text.muted", "Secondary text: notes, sizes, versions" = grey(0xab), grey(0x6d);
-    link: "link", "Text that opens something" = rgb(0x99, 0xc8, 0xff), rgb(0x00, 0x66, 0xcc);
+    muted: "text.muted", "Secondary text: notes, sizes, versions" = rgb(0xA9, 0xBA, 0xD6), rgb(0x5A, 0x6B, 0x8C);
+    link: "link", "Text that opens something" = rgb(0x7F, 0xB2, 0xFF), rgb(0x0B, 0x5F, 0xFF);
     // Dark: #ff9999, 5:1 on the dark tab page (#ff8080 was 4.3:1 there).
     error: "error", "Error text" = rgb(0xff, 0x99, 0x99), rgb(0xc4, 0x2b, 0x1c);
     // Dark: the error colour (light mode's #c42b1c was 2:1 on the dark dialog).
     error_strong: "error.strong", "A failed check's message in Options (connection, browser and helper tests)" = rgb(0xff, 0x99, 0x99), rgb(0xc4, 0x2b, 0x1c);
     warning: "warning", "Warning text" = rgb(0x9d, 0x5d, 0x00), rgb(0x9d, 0x5d, 0x00);
-    success: "success", "Success text (a matching checksum)" = rgb(0x6c, 0xcb, 0x5f), rgb(0x0f, 0x7b, 0x0f);
-    reach_near: "reach.near", "A download's server near by its round trip (under 60 ms), in Properties" = rgb(0x6c, 0xcb, 0x5f), rgb(0x10, 0x7c, 0x10);
+    success: "success", "Success text (a matching checksum)" = rgb(0x3E, 0xCF, 0x7A), rgb(0x0F, 0x7B, 0x0F);
+    reach_near: "reach.near", "A download's server near by its round trip (under 60 ms), in Properties" = rgb(0x3E, 0xCF, 0x7A), rgb(0x10, 0x7C, 0x10);
     reach_medium: "reach.medium", "A server at a medium round trip (60 to 150 ms)" = rgb(0xf7, 0xb0, 0x40), rgb(0x9d, 0x5d, 0x00);
     reach_far: "reach.far", "A server far by its round trip (over 150 ms)" = rgb(0xff, 0x99, 0xa4), rgb(0xc4, 0x2b, 0x1c);
     flag_edge: "flag.edge", "The thin edge around a country's flag" = rgba(0x00, 0x00, 0x00, 40), rgba(0x00, 0x00, 0x00, 40);
-    accent: "accent", "The accent: focus lines, open and default controls, filters, links' focus" = rgb(0x60, 0xcd, 0xff), rgb(0x00, 0x78, 0xd4);
-    focus_ring: "focus.ring", "The dotted keyboard focus rectangle" = grey(0xcc), grey(0x0d);
+    accent: "accent", "The accent: focus lines, open and default controls, filters, links' focus" = rgb(0x4D, 0xA3, 0xFF), rgb(0x0B, 0x5F, 0xFF);
+    focus_ring: "focus.ring", "The dotted keyboard focus rectangle" = rgb(0xBF, 0xD4, 0xFF), rgb(0x10, 0x23, 0x4A);
     // ---- selection ----
-    selection: "selection", "A selection's fill: rows, a chosen day, selected text" = rgb(0x00, 0x78, 0xd4), rgb(0x00, 0x78, 0xd4);
+    selection: "selection", "A selection's fill: rows, a chosen day, selected text" = rgb(0x0B, 0x5F, 0xFF), rgb(0x0B, 0x5F, 0xFF);
     selection_text: "selection.text", "Text on the selection" = grey(0xff), grey(0xff);
     selection_muted: "selection.muted", "Secondary text on the selection" = grey(0xe0), grey(0xe0);
-    selection_inactive: "selection.inactive", "A selected row in a list without the focus" = grey(0x4a), grey(0xd9);
-    selection_focus: "selection.focus", "The focused row's dotted outline on a selected row" = rgb(0xff, 0x99, 0x33), rgb(0xff, 0x99, 0x33);
+    selection_inactive: "selection.inactive", "A selected row in a list without the focus" = rgb(0x23, 0x39, 0x5F), rgb(0xD7, 0xE3, 0xF5);
+    selection_focus: "selection.focus", "The focused row's dotted outline on a selected row" = rgb(0x00, 0xE5, 0xC7), rgb(0x00, 0xC2, 0xA8);
     // ---- group boxes, separators, tabs ----
-    group_line: "group.line", "A group box's frame" = grey(0x50), grey(0xdc);
-    etch_shadow: "etch.shadow", "An etched separator's shadow line" = grey(0x22), grey(0xa0);
-    etch_light: "etch.light", "An etched separator's highlight line" = grey(0x50), grey(0xff);
-    tab_page: "tab.page", "A tab page's body" = grey(0x40), grey(0xf9);
-    tab: "tab", "An unselected tab, and the page's shadow" = grey(0x33), grey(0xf3);
-    tab_hot: "tab.hot", "A tab under the pointer" = grey(0x46), grey(0xfd);
-    chevron: "chevron", "A drop-down's or spin box's arrow" = grey(0xc8), grey(0x6f);
+    group_line: "group.line", "A group box's frame" = rgb(0x2C, 0x42, 0x68), rgb(0xCB, 0xD9, 0xEE);
+    etch_shadow: "etch.shadow", "An etched separator's shadow line" = rgb(0x06, 0x0C, 0x18), rgb(0x9D, 0xB1, 0xD2);
+    etch_light: "etch.light", "An etched separator's highlight line" = rgb(0x2A, 0x40, 0x66), grey(0xff);
+    tab_page: "tab.page", "A tab page's body" = rgb(0x12, 0x20, 0x3C), grey(0xff);
+    tab: "tab", "An unselected tab, and the page's shadow" = rgb(0x0B, 0x13, 0x22), rgb(0xE3, 0xEB, 0xF7);
+    tab_hot: "tab.hot", "A tab under the pointer" = rgb(0x16, 0x29, 0x4D), rgb(0xF4, 0xF8, 0xFE);
+    chevron: "chevron", "A drop-down's or spin box's arrow" = rgb(0xC8, 0xD6, 0xF0), rgb(0x5A, 0x6B, 0x8C);
     chevron_disabled: "chevron.disabled", "A greyed arrow" = grey(0x6a), grey(0xbe);
     // ---- parts without a face of their own ----
-    subtle_hot: "subtle.hot", "A part with no face of its own (an arrow, a column header) under the pointer" = grey(0x45), grey(0xf3);
-    subtle_pressed: "subtle.pressed", "Such a part pressed or open" = grey(0x26), grey(0xe8);
-    highlight_hot: "highlight.hot", "A calendar's day or arrow under the pointer, a drop target" = rgb(0x2d, 0x4a, 0x60), rgb(0xe5, 0xf1, 0xfb);
-    highlight_pressed: "highlight.pressed", "A calendar's day or arrow pressed" = rgb(0x23, 0x3d, 0x52), rgb(0xcc, 0xe4, 0xf7);
+    subtle_hot: "subtle.hot", "A part with no face of its own (an arrow, a column header) under the pointer" = rgb(0x1B, 0x2E, 0x52), rgb(0xED, 0xF3, 0xFD);
+    subtle_pressed: "subtle.pressed", "Such a part pressed or open" = rgb(0x12, 0x24, 0x41), rgb(0xDF, 0xEA, 0xF9);
+    highlight_hot: "highlight.hot", "A calendar's day or arrow under the pointer, a drop target" = rgb(0x14, 0x36, 0x5C), rgb(0xE3, 0xEE, 0xFF);
+    highlight_pressed: "highlight.pressed", "A calendar's day or arrow pressed" = rgb(0x0F, 0x2C, 0x4E), rgb(0xCF, 0xE2, 0xFF);
     // ---- text boxes ----
-    field: "field", "A text box's or a list's inside" = grey(0x2b), grey(0xff);
-    field_border: "field.border", "A text box's border" = grey(0x4b), grey(0xe5);
-    field_bottom: "field.bottom", "A text box's bottom line while it can be typed in" = grey(0x9a), grey(0x86);
-    field_disabled: "field.disabled", "A greyed text box's inside" = grey(0x33), grey(0xf9);
-    field_disabled_border: "field.disabled.border", "A greyed text box's border" = grey(0x44), grey(0xe9);
-    field_readonly: "field.readonly", "A read-only text box's inside" = grey(0x30), grey(0xf3);
-    field_readonly_border: "field.readonly.border", "A read-only text box's border" = grey(0x4b), grey(0xe2);
+    field: "field", "A text box's or a list's inside" = rgb(0x0A, 0x11, 0x1F), grey(0xff);
+    field_border: "field.border", "A text box's border" = rgb(0x2A, 0x3D, 0x63), rgb(0xC9, 0xD6, 0xEC);
+    field_bottom: "field.bottom", "A text box's bottom line while it can be typed in" = rgb(0x5B, 0x7D, 0xB8), rgb(0x7A, 0x90, 0xB8);
+    field_disabled: "field.disabled", "A greyed text box's inside" = rgb(0x14, 0x21, 0x3A), rgb(0xEE, 0xF3, 0xFA);
+    field_disabled_border: "field.disabled.border", "A greyed text box's border" = rgb(0x22, 0x34, 0x5A), rgb(0xD8, 0xE2, 0xF0);
+    field_readonly: "field.readonly", "A read-only text box's inside" = rgb(0x0C, 0x18, 0x30), rgb(0xF2, 0xF6, 0xFC);
+    field_readonly_border: "field.readonly.border", "A read-only text box's border" = rgb(0x2A, 0x3D, 0x63), rgb(0xD3, 0xDE, 0xF0);
     combo_chevron: "combo.chevron", "A drop-down's chevron" = grey(0x6f), grey(0x6f);
     // Dark: the dark parts' tints (light mode's greys showed over the dark box).
-    combo_arrow_hot: "combo.arrow.hot", "An editable drop-down's arrow zone under the pointer" = grey(0x45), grey(0xf3);
-    combo_arrow_pressed: "combo.arrow.pressed", "An editable drop-down's arrow zone pressed or open" = grey(0x26), grey(0xe8);
+    combo_arrow_hot: "combo.arrow.hot", "An editable drop-down's arrow zone under the pointer" = rgb(0x1B, 0x2E, 0x52), rgb(0xED, 0xF3, 0xFD);
+    combo_arrow_pressed: "combo.arrow.pressed", "An editable drop-down's arrow zone pressed or open" = rgb(0x12, 0x24, 0x41), rgb(0xDF, 0xEA, 0xF9);
     // ---- buttons ----
-    button: "button", "A button's face" = grey(0x44), grey(0xfd);
-    button_hot: "button.hot", "A button's face under the pointer" = grey(0x4b), grey(0xf6);
-    button_pressed: "button.pressed", "A button's face pressed" = grey(0x3c), grey(0xf5);
-    button_border: "button.border", "A button's border" = grey(0x55), grey(0xd0);
-    button_bottom: "button.bottom", "A button's bottom edge" = grey(0x4b), grey(0xba);
-    button_text: "button.text", "A button's text" = grey(0xff), grey(0x00);
-    button_text_pressed: "button.text.pressed", "A button's text pressed" = grey(0xc8), grey(0x5d);
-    button_default_border: "button.default.border", "The default button's border" = rgb(0x60, 0xcd, 0xff), rgb(0x00, 0x78, 0xd4);
-    button_default_bottom: "button.default.bottom", "The default button's bottom edge" = rgb(0x4f, 0xb5, 0xe4), rgb(0x00, 0x6b, 0xbe);
-    button_disabled: "button.disabled", "A greyed button's face" = grey(0x3d), grey(0xf9);
-    button_disabled_border: "button.disabled.border", "A greyed button's border" = grey(0x46), grey(0xe9);
-    button_accent: "button.accent", "An accent button's face" = rgb(0x60, 0xcd, 0xff), rgb(0x00, 0x78, 0xd4);
-    button_accent_hot: "button.accent.hot", "An accent button's face under the pointer" = rgb(0x5a, 0xb9, 0xe5), rgb(0x1a, 0x86, 0xd9);
-    button_accent_pressed: "button.accent.pressed", "An accent button's face pressed" = rgb(0x52, 0xa6, 0xd0), rgb(0x00, 0x6c, 0xbe);
-    button_accent_bottom: "button.accent.bottom", "An accent button's bottom edge" = rgb(0x4f, 0xb5, 0xe4), rgb(0x00, 0x5a, 0x9e);
-    button_accent_text: "button.accent.text", "An accent button's text" = grey(0x00), grey(0xff);
-    button_accent_text_pressed: "button.accent.text.pressed", "An accent button's text pressed" = grey(0x1a), rgb(0xe6, 0xf0, 0xfa);
+    button: "button", "A button's face" = rgb(0x1A, 0x2A, 0x49), rgb(0xFD, 0xFE, 0xFF);
+    button_hot: "button.hot", "A button's face under the pointer" = rgb(0x22, 0x35, 0x5C), rgb(0xED, 0xF3, 0xFD);
+    button_pressed: "button.pressed", "A button's face pressed" = rgb(0x16, 0x26, 0x3F), rgb(0xE2, 0xEB, 0xFA);
+    button_border: "button.border", "A button's border" = rgb(0x33, 0x49, 0x7A), rgb(0xC3, 0xD2, 0xEA);
+    button_bottom: "button.bottom", "A button's bottom edge" = rgb(0x2A, 0x3E, 0x66), rgb(0xA9, 0xBE, 0xDD);
+    button_text: "button.text", "A button's text" = grey(0xff), rgb(0x0A, 0x16, 0x33);
+    button_text_pressed: "button.text.pressed", "A button's text pressed" = rgb(0xC7, 0xD6, 0xF2), rgb(0x41, 0x59, 0x7F);
+    button_default_border: "button.default.border", "The default button's border" = rgb(0x4D, 0xA3, 0xFF), rgb(0x0B, 0x5F, 0xFF);
+    button_default_bottom: "button.default.bottom", "The default button's bottom edge" = rgb(0x2E, 0x7F, 0xE0), rgb(0x0A, 0x4F, 0xD6);
+    button_disabled: "button.disabled", "A greyed button's face" = rgb(0x14, 0x21, 0x3A), rgb(0xF0, 0xF4, 0xFA);
+    button_disabled_border: "button.disabled.border", "A greyed button's border" = rgb(0x22, 0x34, 0x5A), rgb(0xDC, 0xE5, 0xF2);
+    button_accent: "button.accent", "An accent button's face" = rgb(0x2B, 0x7F, 0xFF), rgb(0x0B, 0x5F, 0xFF);
+    button_accent_hot: "button.accent.hot", "An accent button's face under the pointer" = rgb(0x4A, 0x93, 0xFF), rgb(0x2B, 0x74, 0xFF);
+    button_accent_pressed: "button.accent.pressed", "An accent button's face pressed" = rgb(0x1F, 0x6A, 0xE0), rgb(0x0A, 0x4F, 0xD6);
+    button_accent_bottom: "button.accent.bottom", "An accent button's bottom edge" = rgb(0x18, 0x59, 0xB8), rgb(0x08, 0x47, 0xB0);
+    button_accent_text: "button.accent.text", "An accent button's text" = grey(0xff), grey(0xff);
+    button_accent_text_pressed: "button.accent.text.pressed", "An accent button's text pressed" = rgb(0xDC, 0xEA, 0xFF), rgb(0xE3, 0xEE, 0xFF);
     button_glow: "button.glow", "The glow inside a button under the pointer, where the style draws one (Luna; transparent: none)" = Color32::TRANSPARENT, Color32::TRANSPARENT;
     gloss: "gloss", "The shine glossy parts blend toward at their top: buttons, boxes, bars and title bars (Luna, Aero, Aqua)" = grey(0xff), grey(0xff);
     // ---- check boxes and radios ----
-    check: "check", "An unchecked box's or radio's inside" = grey(0x2b), grey(0xf3);
-    check_hot: "check.hot", "Its inside under the pointer" = grey(0x3a), grey(0xea);
-    check_pressed: "check.pressed", "Its inside pressed" = grey(0x47), grey(0xdd);
-    check_border: "check.border", "An unchecked box's or radio's border" = grey(0x9b), grey(0x62);
-    check_border_hot: "check.border.hot", "Its border under the pointer" = grey(0xa0), grey(0x62);
-    check_border_pressed: "check.border.pressed", "Its border pressed" = grey(0x70), grey(0x9a);
-    check_border_disabled: "check.border.disabled", "A greyed unchecked box's border" = grey(0x5a), grey(0xc3);
-    check_on: "check.on", "A checked box's or radio's accent" = rgb(0x60, 0xcd, 0xff), rgb(0x00, 0x78, 0xd4);
-    check_on_hot: "check.on.hot", "The checked accent under the pointer" = rgb(0x5a, 0xbc, 0xe8), rgb(0x1a, 0x86, 0xd9);
-    check_on_pressed: "check.on.pressed", "The checked accent pressed" = rgb(0x52, 0xa6, 0xcc), rgb(0x33, 0x92, 0xdc);
-    check_on_disabled: "check.on.disabled", "A greyed checked box's fill" = grey(0x5a), grey(0xc3);
-    check_mark: "check.mark", "The tick or dot on the checked accent" = grey(0x00), grey(0xff);
+    check: "check", "An unchecked box's or radio's inside" = rgb(0x0A, 0x11, 0x1F), grey(0xff);
+    check_hot: "check.hot", "Its inside under the pointer" = rgb(0x14, 0x26, 0x4A), rgb(0xEA, 0xF1, 0xFD);
+    check_pressed: "check.pressed", "Its inside pressed" = rgb(0x1B, 0x30, 0x59), rgb(0xDC, 0xE8, 0xFA);
+    check_border: "check.border", "An unchecked box's or radio's border" = rgb(0x7C, 0x93, 0xBC), rgb(0x84, 0x98, 0xB8);
+    check_border_hot: "check.border.hot", "Its border under the pointer" = rgb(0x93, 0xA9, 0xCC), rgb(0x84, 0x98, 0xB8);
+    check_border_pressed: "check.border.pressed", "Its border pressed" = rgb(0x5F, 0x7C, 0xA8), rgb(0x64, 0x79, 0x9E);
+    check_border_disabled: "check.border.disabled", "A greyed unchecked box's border" = rgb(0x44, 0x59, 0x7E), rgb(0xC0, 0xCE, 0xE4);
+    check_on: "check.on", "A checked box's or radio's accent" = rgb(0x2B, 0x7F, 0xFF), rgb(0x0B, 0x5F, 0xFF);
+    check_on_hot: "check.on.hot", "The checked accent under the pointer" = rgb(0x4A, 0x93, 0xFF), rgb(0x2B, 0x74, 0xFF);
+    check_on_pressed: "check.on.pressed", "The checked accent pressed" = rgb(0x1F, 0x6A, 0xE0), rgb(0x0A, 0x54, 0xE6);
+    check_on_disabled: "check.on.disabled", "A greyed checked box's fill" = rgb(0x44, 0x59, 0x7E), rgb(0xC0, 0xCE, 0xE4);
+    check_mark: "check.mark", "The tick or dot on the checked accent" = grey(0xff), grey(0xff);
     // ---- progress and meters ----
-    progress_track: "progress.track", "A progress bar's track" = grey(0x9a), grey(0x86);
-    progress_bar: "progress.bar", "A progress bar's fill" = rgb(0x60, 0xcd, 0xff), rgb(0x00, 0x78, 0xd4);
-    meter_track: "meter.track", "A meter's track (a download's part done)" = grey(0x2b), grey(0xe6);
-    meter_edge: "meter.edge", "A meter's edge" = grey(0x4b), grey(0xbc);
-    meter_fill: "meter.fill", "A meter's fill" = rgb(0x0f, 0x7b, 0x0f), rgb(0x0f, 0x7b, 0x0f);
+    progress_track: "progress.track", "A progress bar's track" = rgb(0x54, 0x69, 0x8F), rgb(0x84, 0x98, 0xB8);
+    progress_bar: "progress.bar", "A progress bar's fill" = rgb(0x00, 0xD0, 0xB8), rgb(0x00, 0xA8, 0x8F);
+    meter_track: "meter.track", "A meter's track (a download's part done)" = rgb(0x0A, 0x11, 0x1F), rgb(0xE1, 0xEA, 0xF4);
+    meter_edge: "meter.edge", "A meter's edge" = rgb(0x2A, 0x40, 0x66), rgb(0xB4, 0xC6, 0xE2);
+    meter_fill: "meter.fill", "A meter's fill" = rgb(0x12, 0xA5, 0x94), rgb(0x12, 0xA5, 0x94);
     // ---- lists and tables ----
-    list: "list", "The download list's background" = grey(0x39), grey(0xff);
-    list_frame: "list.frame", "A list's, a table's or a box's outline" = grey(0x5a), rgb(0x82, 0x87, 0x90);
-    grid: "grid", "Grid lines between a list's rows in dialogs" = grey(0x40), grey(0xf0);
-    list_grid: "list.grid", "The download list's grid lines" = grey(0x55), grey(0xf0);
-    header: "header", "Every list's and table's column headers" = grey(0x19), grey(0xff);
-    header_line: "header.line", "A header's bottom line in dialogs' lists" = grey(0x4e), grey(0xe5);
-    header_sep: "header.sep", "The dividers between column headers" = grey(0x63), grey(0xe5);
-    table_line: "table.line", "The dividers in the link grabber's and Add torrent's tables" = grey(0x4a), grey(0xe5);
-    sorted: "header.sorted", "The sorted column's header" = grey(0x26), grey(0xf0);
-    sort_arrow: "header.sort-arrow", "The sort chevron" = grey(0xc8), grey(0x60);
-    row_pressed: "row.pressed", "A list row pressed" = grey(0x4f), grey(0xe8);
+    list: "list", "The download list's background" = rgb(0x10, 0x1B, 0x33), grey(0xff);
+    list_frame: "list.frame", "A list's, a table's or a box's outline" = rgb(0x3A, 0x54, 0x84), rgb(0x7E, 0x93, 0xB8);
+    grid: "grid", "Grid lines between a list's rows in dialogs" = rgb(0x16, 0x26, 0x3F), rgb(0xEA, 0xF0, 0xF8);
+    list_grid: "list.grid", "The download list's grid lines" = rgb(0x22, 0x3A, 0x63), rgb(0xEA, 0xF0, 0xF8);
+    header: "header", "Every list's and table's column headers" = rgb(0x0A, 0x12, 0x20), grey(0xff);
+    header_line: "header.line", "A header's bottom line in dialogs' lists" = rgb(0x26, 0x39, 0x5E), rgb(0xD9, 0xE3, 0xF2);
+    header_sep: "header.sep", "The dividers between column headers" = rgb(0x2E, 0x44, 0x70), rgb(0xD9, 0xE3, 0xF2);
+    table_line: "table.line", "The dividers in the link grabber's and Add torrent's tables" = rgb(0x2A, 0x40, 0x66), rgb(0xD9, 0xE3, 0xF2);
+    sorted: "header.sorted", "The sorted column's header" = rgb(0x14, 0x26, 0x4A), rgb(0xE8, 0xF0, 0xFC);
+    sort_arrow: "header.sort-arrow", "The sort chevron" = rgb(0xC8, 0xD6, 0xF0), rgb(0x5A, 0x6B, 0x8C);
+    row_pressed: "row.pressed", "A list row pressed" = rgb(0x1B, 0x30, 0x59), rgb(0xDF, 0xEA, 0xF9);
     chip_web: "chip.web", "The download list's Web chip" = rgb(0x2e, 0x9d, 0x52), rgb(0x2e, 0x9d, 0x52);
     chip_torrent: "chip.torrent", "The download list's Torrent chip" = rgb(0x7e, 0x4f, 0xd0), rgb(0x7e, 0x4f, 0xd0);
     chip_text: "chip.text", "Text on a chip" = grey(0xff), grey(0xff);
     drag_ghost: "list.drag-ghost", "A column header being dragged" = rgba(0x60, 0x60, 0x60, 160), rgba(0x60, 0x60, 0x60, 160);
-    marquee: "list.marquee", "The rubber band that selects rows" = rgba(0x33, 0x99, 0xff, 0x40), rgba(0x33, 0x99, 0xff, 0x40);
-    marquee_border: "list.marquee.border", "The rubber band's edge" = rgb(0x33, 0x99, 0xff), rgb(0x33, 0x99, 0xff);
+    marquee: "list.marquee", "The rubber band that selects rows" = rgba(0x0B, 0x5F, 0xFF, 0x40), rgba(0x0B, 0x5F, 0xFF, 0x40);
+    marquee_border: "list.marquee.border", "The rubber band's edge" = rgb(0x4D, 0xA3, 0xFF), rgb(0x0B, 0x5F, 0xFF);
     // ---- scroll bars ----
-    scroll_track: "scroll.track", "A scroll bar's track" = grey(0x17), grey(0xf0);
-    scroll_corner: "scroll.corner", "Where two scroll bars meet" = grey(0x38), grey(0xf0);
-    scroll_thumb: "scroll.thumb", "A scroll bar's thumb and arrows" = grey(0x95), grey(0x85);
-    scroll_thumb_hot: "scroll.thumb.hot", "The thumb or an arrow under the pointer" = grey(0xb0), grey(0x70);
-    scroll_thumb_pressed: "scroll.thumb.pressed", "The thumb or an arrow pressed or dragged" = grey(0xc8), grey(0x5c);
-    scroll_edge: "scroll.edge", "The edge of a scroll bar's arrow buttons and thumb, where the style draws them as buttons (Luna)" = grey(0x95), grey(0x85);
+    scroll_track: "scroll.track", "A scroll bar's track" = rgb(0x08, 0x10, 0x20), rgb(0xED, 0xF2, 0xF9);
+    scroll_corner: "scroll.corner", "Where two scroll bars meet" = rgb(0x0D, 0x18, 0x30), rgb(0xED, 0xF2, 0xF9);
+    scroll_thumb: "scroll.thumb", "A scroll bar's thumb and arrows" = rgb(0x46, 0x60, 0x8F), rgb(0xA9, 0xBE, 0xDD);
+    scroll_thumb_hot: "scroll.thumb.hot", "The thumb or an arrow under the pointer" = rgb(0x5B, 0x7C, 0xB3), rgb(0x8C, 0xA6, 0xCC);
+    scroll_thumb_pressed: "scroll.thumb.pressed", "The thumb or an arrow pressed or dragged" = rgb(0x6E, 0x90, 0xC7), rgb(0x74, 0x8F, 0xBF);
+    scroll_edge: "scroll.edge", "The edge of a scroll bar's arrow buttons and thumb, where the style draws them as buttons (Luna)" = rgb(0x46, 0x60, 0x8F), rgb(0xA9, 0xBE, 0xDD);
     scroll_glyph: "scroll.glyph", "The arrows on a scroll bar's buttons and the thumb's grip, where the style draws buttons (Luna)" = grey(0xff), grey(0x00);
     // ---- menu bar and menus ----
-    menubar: "menubar", "The menu bar" = grey(0x20), grey(0xff);
-    menubar_bottom: "menubar.bottom", "The menu bar's last row" = grey(0x20), grey(0xf2);
-    menubar_line: "menubar.line", "The line under the menu bar" = grey(0x20), grey(0xf0);
-    menubar_hot: "menubar.hot", "A menu title under the pointer" = grey(0x50), grey(0xf5);
-    menubar_open: "menubar.open", "The open menu's title" = grey(0x50), grey(0xf9);
-    menu: "menu", "A menu's background" = grey(0x2b), grey(0xf9);
-    menu_item: "menu.item", "A menu item" = grey(0x2c), grey(0xf9);
-    menu_hot: "menu.hot", "A menu item under the pointer" = grey(0x35), grey(0xf0);
-    menu_border: "menu.border", "A menu's and a popup's frame" = grey(0x3e), grey(0xe5);
-    menu_sep: "menu.sep", "A menu's separators" = grey(0x3e), grey(0xd7);
-    menu_text: "menu.text", "A menu's text" = grey(0xff), grey(0x00);
-    menu_glyph: "menu.glyph", "Bullets, ticks and submenu arrows" = grey(0xff), grey(0x1a);
-    menu_text_disabled: "menu.text.disabled", "A greyed menu item" = grey(0x6d), grey(0x9f);
+    menubar: "menubar", "The menu bar" = rgb(0x0B, 0x14, 0x28), grey(0xff);
+    menubar_bottom: "menubar.bottom", "The menu bar's last row" = rgb(0x0B, 0x14, 0x28), rgb(0xED, 0xF2, 0xFA);
+    menubar_line: "menubar.line", "The line under the menu bar" = rgb(0x1D, 0x2F, 0x52), rgb(0xE1, 0xEA, 0xF6);
+    menubar_hot: "menubar.hot", "A menu title under the pointer" = rgb(0x1B, 0x2E, 0x52), rgb(0xEA, 0xF1, 0xFD);
+    menubar_open: "menubar.open", "The open menu's title" = rgb(0x1B, 0x2E, 0x52), grey(0xff);
+    menu: "menu", "A menu's background" = rgb(0x10, 0x1C, 0x34), grey(0xff);
+    menu_item: "menu.item", "A menu item" = rgb(0x10, 0x1C, 0x34), grey(0xff);
+    menu_hot: "menu.hot", "A menu item under the pointer" = rgb(0x1B, 0x30, 0x59), rgb(0xEA, 0xF1, 0xFD);
+    menu_border: "menu.border", "A menu's and a popup's frame" = rgb(0x2A, 0x3F, 0x68), rgb(0xD3, 0xDE, 0xF0);
+    menu_sep: "menu.sep", "A menu's separators" = rgb(0x22, 0x34, 0x5A), rgb(0xDC, 0xE6, 0xF4);
+    menu_text: "menu.text", "A menu's text" = grey(0xff), rgb(0x0A, 0x16, 0x33);
+    menu_glyph: "menu.glyph", "Bullets, ticks and submenu arrows" = grey(0xff), rgb(0x16, 0x29, 0x4D);
+    menu_text_disabled: "menu.text.disabled", "A greyed menu item" = rgb(0x7E, 0x8D, 0xA6), rgb(0x93, 0xA5, 0xC0);
     // ---- toolbar ----
-    toolbar_line: "toolbar.line", "The toolbar's top line" = grey(0x4a), grey(0xa0);
-    toolbar_line_light: "toolbar.line.light", "The highlight under it" = grey(0x39), grey(0xff);
-    toolbar_hot: "toolbar.hot", "A toolbar button under the pointer" = rgb(0x33, 0x41, 0x4d), rgb(0xe5, 0xf3, 0xff);
-    toolbar_hot_faint: "toolbar.hot.faint", "A split button's other part while one is under the pointer" = rgb(0x37, 0x3b, 0x3f), rgb(0xf3, 0xf9, 0xff);
-    toolbar_pressed: "toolbar.pressed", "A toolbar button pressed" = rgb(0x2a, 0x36, 0x40), rgb(0xcc, 0xe8, 0xff);
-    toolbar_hot_edge: "toolbar.hot.edge", "A hot toolbar button's edge" = rgb(0x4d, 0x5f, 0x6e), rgb(0xcc, 0xe8, 0xff);
-    toolbar_hot_border: "toolbar.hot.border", "A hot toolbar button's border (transparent: none)" = Color32::TRANSPARENT, rgb(0xcc, 0xe8, 0xff);
-    toolbar_split_shadow: "toolbar.split.shadow", "A split button's divider at rest: its shadow" = grey(0x26), grey(0xc6);
-    toolbar_split_light: "toolbar.split.light", "The divider's highlight" = grey(0x4d), grey(0xff);
-    toolbar_text_disabled: "toolbar.text.disabled", "A greyed toolbar label" = grey(0xa0), grey(0xa0);
-    toolbar_arrow: "toolbar.arrow", "A drop-down button's arrow" = grey(0xd0), grey(0x28);
+    toolbar_line: "toolbar.line", "The toolbar's top line" = rgb(0x2A, 0x40, 0x66), rgb(0x93, 0xA9, 0xC8);
+    toolbar_line_light: "toolbar.line.light", "The highlight under it" = rgb(0x0D, 0x18, 0x30), grey(0xff);
+    toolbar_hot: "toolbar.hot", "A toolbar button under the pointer" = rgb(0x16, 0x29, 0x4A), rgb(0xE3, 0xEE, 0xFF);
+    toolbar_hot_faint: "toolbar.hot.faint", "A split button's other part while one is under the pointer" = rgb(0x13, 0x1F, 0x38), rgb(0xF2, 0xF7, 0xFF);
+    toolbar_pressed: "toolbar.pressed", "A toolbar button pressed" = rgb(0x10, 0x20, 0x3C), rgb(0xCF, 0xE2, 0xFF);
+    toolbar_hot_edge: "toolbar.hot.edge", "A hot toolbar button's edge" = rgb(0x35, 0x50, 0x7E), rgb(0xB9, 0xD4, 0xFF);
+    toolbar_hot_border: "toolbar.hot.border", "A hot toolbar button's border (transparent: none)" = Color32::TRANSPARENT, rgb(0xB9, 0xD4, 0xFF);
+    toolbar_split_shadow: "toolbar.split.shadow", "A split button's divider at rest: its shadow" = rgb(0x0A, 0x13, 0x22), rgb(0xB9, 0xC8, 0xDF);
+    toolbar_split_light: "toolbar.split.light", "The divider's highlight" = rgb(0x2A, 0x40, 0x66), grey(0xff);
+    toolbar_text_disabled: "toolbar.text.disabled", "A greyed toolbar label" = rgb(0x7E, 0x8D, 0xA6), rgb(0x93, 0xA5, 0xC0);
+    toolbar_arrow: "toolbar.arrow", "A drop-down button's arrow" = rgb(0xC8, 0xD6, 0xF0), rgb(0x22, 0x34, 0x5A);
     icon_disabled: "icon.disabled", "A greyed icon's ink (its start)" = grey(0x9f), grey(0x9f);
     icon_disabled_end: "icon.disabled.end", "A greyed icon's ink (its end)" = grey(0x9a), grey(0x9a);
     // ---- categories tree ----
-    tree: "tree", "The categories tree's background" = grey(0x20), grey(0xff);
-    tree_lines: "tree.lines", "The tree's dotted connectors" = grey(0x6d), grey(0x6d);
+    tree: "tree", "The categories tree's background" = rgb(0x0B, 0x15, 0x28), rgb(0xF4, 0xF8, 0xFE);
+    tree_lines: "tree.lines", "The tree's dotted connectors" = rgb(0x5F, 0x74, 0x99), rgb(0x8C, 0xA0, 0xC2);
     tree_expander: "tree.expander", "The tree's chevrons, where the variant draws them" = grey(0xff), grey(0x1a);
     tree_frame: "tree.frame", "The categories pane's frame" = grey(0xdc), grey(0xdc);
     // ---- progress window ----
-    status_value: "progress.status", "The progress window's Status value" = grey(0xff), rgb(0x00, 0x00, 0xff);
+    status_value: "progress.status", "The progress window's Status value" = grey(0xff), rgb(0x0B, 0x5F, 0xFF);
     connections: "progress.connections", "The progress window's connections table's background (transparent: a list's, the field's)" = Color32::TRANSPARENT, Color32::TRANSPARENT;
     progress_label_disabled: "progress.label.disabled", "A greyed label in the progress window" = grey(0x80), grey(0x80);
     segment_border: "segments.border", "The segment bar's frame" = rgb(0x65, 0x6b, 0x7b), rgb(0x65, 0x6b, 0x7b);
@@ -330,8 +330,8 @@ palette! {
     piece_partial: "pieces.partial", "A square standing for pieces partly here" = rgb(0x3a, 0x6e, 0x4b), rgb(0x9c, 0xd2, 0xae);
     piece_missing: "pieces.missing", "A piece not here yet" = grey(0x45), grey(0xd6);
     // ---- title bars we draw ----
-    caption: "caption", "A title bar ADM draws itself" = grey(0x20), grey(0xff);
-    caption_text: "caption.text", "Its title and glyphs" = grey(0xff), grey(0x00);
+    caption: "caption", "A title bar ADM draws itself" = rgb(0x0B, 0x14, 0x28), grey(0xff);
+    caption_text: "caption.text", "Its title and glyphs" = grey(0xff), rgb(0x0A, 0x16, 0x33);
     caption_text_inactive: "caption.text.inactive", "Its title and glyphs while the window isn't the active one, and a greyed button's" = grey(0x8a), grey(0x8a);
     caption_hot: "caption.hot", "A caption button under the pointer (a tint over the bar)" = rgba(0xff, 0xff, 0xff, 0x0f), rgba(0x00, 0x00, 0x00, 0x09);
     caption_pressed: "caption.pressed", "A caption button pressed (a tint over the bar)" = rgba(0xff, 0xff, 0xff, 0x0a), rgba(0x00, 0x00, 0x00, 0x06);
@@ -344,39 +344,39 @@ palette! {
     caption_glyph_inactive: "caption.glyph.inactive", "The caption buttons' symbols while the window isn't the active one, where the style shows a face (transparent: their own, faded)" = Color32::TRANSPARENT, Color32::TRANSPARENT;
     caption_edge_inactive: "caption.edge.inactive", "The caption buttons' edge while the window isn't the active one, where the style draws one (transparent: as when active)" = Color32::TRANSPARENT, Color32::TRANSPARENT;
     // ---- ADM's green: the "go" actions (Start download, Add link) ----
-    go: "go", "A go action's face (Start download, Add link): ADM's green" = rgb(0x57, 0xcc, 0x5a), rgb(0x57, 0xcc, 0x5a);
-    go_edge: "go.edge", "A go action's bottom edge" = rgb(0x3e, 0x9e, 0x41), rgb(0x3e, 0x9e, 0x41);
+    go: "go", "A go action's face (Start download, Add link): ADM's green" = rgb(0x10, 0xB9, 0x81), rgb(0x10, 0xB9, 0x81);
+    go_edge: "go.edge", "A go action's bottom edge" = rgb(0x0B, 0x8A, 0x5F), rgb(0x0B, 0x8A, 0x5F);
     go_ink: "go.ink", "Text and glyphs on a go action" = rgb(0x08, 0x20, 0x0b), rgb(0x08, 0x20, 0x0b);
     // ---- the phone's layout (Android): Windows 11's light window, ADM's navy board in dark ----
-    phone_window: "phone.window", "The phone's pages' background" = rgb(0x08, 0x12, 0x26), grey(0xf0);
-    phone_sheet: "phone.sheet", "A sheet rising from the bottom of the phone's screen (Add a link)" = rgb(0x0c, 0x1a, 0x33), grey(0xf3);
-    phone_surface: "phone.surface", "The phone's bars, cards and lists" = rgb(0x0c, 0x1a, 0x33), grey(0xff);
-    phone_line: "phone.line", "The edges of the phone's bars and cards" = rgb(0x2a, 0x3d, 0x63), grey(0xdc);
-    phone_grid: "phone.grid", "The lines between the rows of a card or a list on the phone" = rgb(0x16, 0x26, 0x4a), grey(0xed);
-    phone_text: "phone.text", "The phone's text" = rgb(0xf2, 0xf5, 0xfb), grey(0x1a);
-    phone_muted: "phone.muted", "The phone's secondary text: sizes, times, labels" = rgb(0xb7, 0xc3, 0xda), grey(0x5f);
-    phone_accent: "phone.accent", "The phone's accent: the chosen tab's bar, a chosen chip, a switch that is on" = rgb(0x60, 0xcd, 0xff), rgb(0x00, 0x78, 0xd4);
-    phone_accent_text: "phone.accent.text", "Text in the accent: the chosen tab, a row's Pause and Resume" = rgb(0x60, 0xcd, 0xff), rgb(0x00, 0x67, 0xc0);
+    phone_window: "phone.window", "The phone's pages' background" = rgb(0x08, 0x12, 0x26), rgb(0xEE, 0xF3, 0xFB);
+    phone_sheet: "phone.sheet", "A sheet rising from the bottom of the phone's screen (Add a link)" = rgb(0x0C, 0x1A, 0x33), rgb(0xF4, 0xF8, 0xFE);
+    phone_surface: "phone.surface", "The phone's bars, cards and lists" = rgb(0x0C, 0x1A, 0x33), grey(0xff);
+    phone_line: "phone.line", "The edges of the phone's bars and cards" = rgb(0x2A, 0x3D, 0x63), rgb(0xCB, 0xD9, 0xEE);
+    phone_grid: "phone.grid", "The lines between the rows of a card or a list on the phone" = rgb(0x16, 0x26, 0x4A), rgb(0xE6, 0xEE, 0xF8);
+    phone_text: "phone.text", "The phone's text" = rgb(0xF2, 0xF5, 0xFB), rgb(0x12, 0x23, 0x3F);
+    phone_muted: "phone.muted", "The phone's secondary text: sizes, times, labels" = rgb(0xB7, 0xC3, 0xDA), rgb(0x5A, 0x6B, 0x8C);
+    phone_accent: "phone.accent", "The phone's accent: the chosen tab's bar, a chosen chip, a switch that is on" = rgb(0x4D, 0xA3, 0xFF), rgb(0x0B, 0x5F, 0xFF);
+    phone_accent_text: "phone.accent.text", "Text in the accent: the chosen tab, a row's Pause and Resume" = rgb(0x4D, 0xA3, 0xFF), rgb(0x0B, 0x5F, 0xFF);
     phone_on_accent: "phone.accent.ink", "Text on the accent (a chosen chip)" = grey(0x00), grey(0xff);
-    phone_meter: "phone.meter", "The phone's progress bars' fill" = rgb(0x57, 0xcc, 0x5a), rgb(0x0f, 0x7b, 0x0f);
-    phone_track: "phone.meter.track", "The phone's progress bars' track" = rgb(0x13, 0x25, 0x4a), grey(0xe6);
-    phone_track_edge: "phone.meter.edge", "The phone's progress bars' edge" = rgb(0x2a, 0x3d, 0x63), grey(0xbc);
+    phone_meter: "phone.meter", "The phone's progress bars' fill" = rgb(0x00, 0xD0, 0xB8), rgb(0x00, 0xA8, 0x8F);
+    phone_track: "phone.meter.track", "The phone's progress bars' track" = rgb(0x13, 0x25, 0x4A), rgb(0xE1, 0xEA, 0xF4);
+    phone_track_edge: "phone.meter.edge", "The phone's progress bars' edge" = rgb(0x2A, 0x3D, 0x63), rgb(0xB4, 0xC6, 0xE2);
     phone_paused: "phone.meter.paused", "A paused download's bar on the phone" = rgb(0x7d, 0x8a, 0xa5), grey(0x8a);
-    phone_tile: "phone.tile", "The tile a file's type is written on in the phone's list" = rgb(0x13, 0x25, 0x4a), grey(0xf7);
-    phone_button: "phone.button", "A button's face on the phone" = rgb(0x13, 0x25, 0x4a), grey(0xfd);
-    phone_button_border: "phone.button.border", "A button's border on the phone" = rgb(0x2a, 0x3d, 0x63), grey(0xd0);
-    phone_button_bottom: "phone.button.bottom", "A button's bottom edge on the phone" = rgb(0x06, 0x10, 0x1f), grey(0xba);
-    phone_chip: "phone.chip", "A category chip that isn't chosen" = rgb(0x0c, 0x1a, 0x33), grey(0xfd);
-    phone_link: "phone.link", "An address on the phone" = rgb(0x99, 0xc8, 0xff), rgb(0x00, 0x66, 0xcc);
-    phone_ok: "phone.ok", "A good answer on the phone (Resume capability: Yes)" = rgb(0x7f, 0xe0, 0x7f), rgb(0x0f, 0x7b, 0x0f);
-    phone_handle: "phone.handle", "A sheet's handle" = rgb(0x3a, 0x4e, 0x78), grey(0xbd);
+    phone_tile: "phone.tile", "The tile a file's type is written on in the phone's list" = rgb(0x13, 0x25, 0x4A), rgb(0xEF, 0xF5, 0xFD);
+    phone_button: "phone.button", "A button's face on the phone" = rgb(0x13, 0x25, 0x4A), rgb(0xFD, 0xFE, 0xFF);
+    phone_button_border: "phone.button.border", "A button's border on the phone" = rgb(0x2A, 0x3D, 0x63), rgb(0xC3, 0xD2, 0xEA);
+    phone_button_bottom: "phone.button.bottom", "A button's bottom edge on the phone" = rgb(0x06, 0x10, 0x1F), rgb(0xA9, 0xBE, 0xDD);
+    phone_chip: "phone.chip", "A category chip that isn't chosen" = rgb(0x0C, 0x1A, 0x33), rgb(0xFD, 0xFE, 0xFF);
+    phone_link: "phone.link", "An address on the phone" = rgb(0x7F, 0xB2, 0xFF), rgb(0x0B, 0x5F, 0xFF);
+    phone_ok: "phone.ok", "A good answer on the phone (Resume capability: Yes)" = rgb(0x3E, 0xCF, 0x7A), rgb(0x0F, 0x7B, 0x0F);
+    phone_handle: "phone.handle", "A sheet's handle" = rgb(0x3A, 0x4E, 0x78), rgb(0xA9, 0xBE, 0xDD);
     phone_field: "phone.field", "A text box's inside on the phone" = rgb(0x08, 0x12, 0x26), grey(0xff);
-    phone_field_border: "phone.field.border", "A text box's border on the phone" = rgb(0x2a, 0x3d, 0x63), grey(0xe0);
-    phone_picked: "phone.picked", "A chosen row on the phone (a video's quality)" = rgba(0x57, 0xcc, 0x5a, 0x29), rgba(0x57, 0xcc, 0x5a, 0x29);
+    phone_field_border: "phone.field.border", "A text box's border on the phone" = rgb(0x2A, 0x3D, 0x63), rgb(0xD3, 0xDE, 0xF0);
+    phone_picked: "phone.picked", "A chosen row on the phone (a video's quality)" = rgba(0x00, 0xC2, 0xA8, 0x29), rgba(0x00, 0xC2, 0xA8, 0x29);
     phone_switch_off: "phone.switch.off", "A switch's edge while it is off" = rgb(0xb7, 0xc3, 0xda), grey(0x86);
     phone_segment_edge: "phone.segments.edge", "The segment bar's edge on the phone" = rgb(0x2a, 0x3d, 0x63), grey(0xa0);
     phone_kind_video: "phone.kind.video", "A video's type on its tile" = rgb(0xc3, 0xa8, 0xff), rgb(0x6a, 0x3f, 0xc8);
-    phone_kind_program: "phone.kind.program", "A program's type on its tile" = rgb(0x7f, 0xc8, 0xff), rgb(0x00, 0x67, 0xc0);
+    phone_kind_program: "phone.kind.program", "A program's type on its tile" = rgb(0x7F, 0xC8, 0xFF), rgb(0x0B, 0x5F, 0xFF);
     phone_kind_torrent: "phone.kind.torrent", "A torrent's tile" = rgb(0xc3, 0xa8, 0xff), rgb(0x7e, 0x4f, 0xd0);
     phone_kind_compressed: "phone.kind.compressed", "An archive's type on its tile" = rgb(0xf2, 0xc4, 0x6b), rgb(0x8a, 0x5a, 0x00);
     phone_kind_music: "phone.kind.music", "Music's type on its tile" = rgb(0xff, 0x9f, 0xc3), rgb(0xb0, 0x24, 0x5a);
@@ -386,16 +386,16 @@ palette! {
     // ---- other ----
     drop_edge: "drop-target.edge", "The drop target's edge at rest" = grey(0x8d), grey(0x8d);
     // ---- egui's own widgets (tooltips, multi-line boxes' scroll bars) ----
-    egui_panel: "egui.panel", "egui's panel background" = grey(0x2b), grey(0xf0);
-    egui_window: "egui.window", "Tooltips' background" = grey(0x2b), grey(0xf9);
-    egui_window_border: "egui.window.border", "Tooltips' border" = grey(0x1a), grey(0xe5);
-    egui_text: "egui.text", "Tooltips' text" = grey(0xf0), grey(0x00);
+    egui_panel: "egui.panel", "egui's panel background" = rgb(0x10, 0x1C, 0x34), rgb(0xEE, 0xF3, 0xFB);
+    egui_window: "egui.window", "Tooltips' background" = rgb(0x12, 0x20, 0x3C), grey(0xff);
+    egui_window_border: "egui.window.border", "Tooltips' border" = rgb(0x06, 0x0B, 0x16), rgb(0xD3, 0xDE, 0xF0);
+    egui_text: "egui.text", "Tooltips' text" = rgb(0xF0, 0xF4, 0xFA), rgb(0x0A, 0x16, 0x33);
     egui_selection_text: "egui.selection.text", "Selected text's ink in egui's boxes" = grey(0xf0), grey(0xff);
-    egui_extreme: "egui.extreme", "egui's darkest (or lightest) background" = grey(0x1a), grey(0xff);
+    egui_extreme: "egui.extreme", "egui's darkest (or lightest) background" = rgb(0x06, 0x0B, 0x16), grey(0xff);
     // Light: egui's own light values (the classic look set only the dark ones).
-    egui_faint: "egui.faint", "egui's faint background" = grey(0x3e), Color32::from_rgba_premultiplied(5, 5, 5, 0);
-    egui_widget: "egui.widget", "egui's widgets at rest" = grey(0x3a), grey(0xe6);
-    egui_widget_border: "egui.widget.border", "Their border (transparent: none)" = grey(0x6a), Color32::TRANSPARENT;
+    egui_faint: "egui.faint", "egui's faint background" = rgb(0x16, 0x26, 0x3F), Color32::from_rgba_premultiplied(5, 5, 5, 0);
+    egui_widget: "egui.widget", "egui's widgets at rest" = rgb(0x1A, 0x2C, 0x4E), rgb(0xE2, 0xEA, 0xF6);
+    egui_widget_border: "egui.widget.border", "Their border (transparent: none)" = rgb(0x3A, 0x54, 0x84), Color32::TRANSPARENT;
 }
 
 /// Declares [`Metrics`]: one `f32` field per size, its theme-file key and what it sizes, with
