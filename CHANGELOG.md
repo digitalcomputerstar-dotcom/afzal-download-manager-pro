@@ -699,6 +699,22 @@ These changes come in version 0.6.0.
 - A download started in the browser (a video's download button, a link, a magnet or .torrent) now opens only its dialog when the main window is hidden or minimized, instead of always bringing the full window up.
 
 
+## [0.5.9] - 2026-12-02
+
+### Changed
+
+- **ADM points at its own home now:** Tell a friend shares ADM's GitHub page, the
+  repository and bug-report links open ADM's repository, crash reports go there too,
+  and the update check reads ADM's own releases instead of the original project's.
+- **Release files are named `AfzalDownloadManager-*`** by the build itself (the
+  installer, the zips, the extension and the symbols), and the app looks for those
+  names when it updates.
+- **Support is an email:** Help → Support ADM and the About window now open a mail
+  to Digital Computer Star. The GitHub Sponsors link and the repository's Sponsor
+  button are removed.
+- **The browser extension** no longer shows the "loaded by hand — add it from the
+  Chrome Web Store" note in its popup; ADM's extension comes from the releases page.
+
 ## [0.5.2] - 2026-11-09
 
 A big fixes release: YouTube and video downloads, crashes and freezes, downloads on slow disks, the Mac helper, plus a Safari extension, far more file types and a few new columns and options.

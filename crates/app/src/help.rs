@@ -13,9 +13,9 @@ use crate::winui::{self, ButtonKind, r};
 
 /// The repository: problem reports, releases, source, licences.
 pub const REPO: &str = "https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro";
-/// The creator's GitHub Sponsors page: Help → Support ADM, About's last line. The website, the
-/// extension's popup and the repository's Sponsor button (.github/FUNDING.yml) point there too.
-pub const SPONSORS: &str = "https://github.com/sponsors/anefzaoui";
+/// ADM's support address: Help → Support ADM and About's last line open the mail program
+/// with this address (Digital Computer Star).
+pub const SUPPORT: &str = "mailto:muhammadafzal6032@gmail.com";
 const LATEST: &str = "https://api.github.com/repos/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest";
 /// The repository on GitHub (`owner/name`): its release pages when GitHub's API refuses for its
 /// rate limit (#1337).
@@ -116,12 +116,12 @@ pub fn open_page(doc: &str) {
     }
 }
 
-/// Help → Support ADM and About's link: the Sponsors page in the browser. Asked for only: ADM
-/// never brings it up by itself, and never in an off-screen test run (MDM_OFFSCREEN), whose
-/// clicks come from scripts, not from a person at the browser.
+/// Help → Support ADM and About's link: the support address in the mail program. Asked for
+/// only: ADM never brings it up by itself, and never in an off-screen test run
+/// (MDM_OFFSCREEN), whose clicks come from scripts, not from a person at the keyboard.
 pub fn support() {
     if !crate::offscreen() {
-        crate::launch::open(SPONSORS);
+        crate::launch::open(SUPPORT);
     }
 }
 
@@ -1099,14 +1099,14 @@ impl About {
                 if winui::link(ui, &p, privacy.0, privacy.1, "Privacy policy", "privacy") {
                     open_privacy();
                 }
-                // Its own row under them: the creator's Sponsors page (Help → Support ADM).
+                // Its own row under them: the support address (Help → Support ADM).
                 y += 22.0;
                 if winui::link(
                     ui,
                     &p,
                     o.x + 80.0,
                     y,
-                    "Support ADM on GitHub Sponsors",
+                    "Support ADM — email Digital Computer Star",
                     "support",
                 ) {
                     support();

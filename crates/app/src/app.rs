@@ -481,7 +481,7 @@ enum Cmd {
     CheckUpdates,
     About,
     TellFriend,
-    /// Help → Support ADM: the creator's GitHub Sponsors page in the browser.
+    /// Help → Support ADM: ADM's support address in the mail program.
     Support,
     Exit,
     Stop,
@@ -11648,7 +11648,7 @@ impl App {
                 Sep,
                 I("&About Afzal Download Manager", Cmd::About, true, false),
                 I("Tell a &friend", Cmd::TellFriend, true, false),
-                // ADM's, not IDM's: the creator's GitHub Sponsors page, asked for only.
+                // ADM's, not IDM's: the support address, asked for only.
                 I("Support AD&M", Cmd::Support, true, false),
             ],
         };
