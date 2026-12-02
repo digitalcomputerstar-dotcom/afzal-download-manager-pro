@@ -13,14 +13,11 @@
 </p>
 
 <p align="center">
-  🧩 <b>Browser extension:</b> ADM ships the original project's extension (same listing,
-  same ID): add it from the
-  <a href="https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp">Chrome Web Store</a>
-  or <a href="https://addons.mozilla.org/firefox/addon/mister-download-manager/">Firefox Add-ons</a>
-  — the store listings still carry the original <i>Mister Download Manager</i> name — or
-  install it <b>by hand</b> from the <code>-extension-chromium.zip</code> in every
-  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases">release</a> —
-  it works the same in Chrome, Edge, Brave, Opera, Vivaldi and Helium, and in Firefox
+  🧩 <b>Browser extension:</b> ADM's extension is not on any store — download the
+  <code>-extension-chromium.zip</code> from any
+  <a href="https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases">release</a>
+  and install it <b>by hand</b> (Developer mode → Load unpacked). It works in Chrome,
+  Edge, Brave, Opera, Vivaldi and Helium, and in Firefox
   (<a href="USER-GUIDE.md#the-browser-extension--how-downloads-are-caught">how, step by step</a>).
 </p>
 
@@ -112,7 +109,7 @@ one:
 | `...-x64.zip` | You want the plain programs without an installer. |
 | `...-setup-arm64.exe`, `...-portable-arm64.zip`, `...-arm64.zip` | The same three for **Windows on ARM** (Snapdragon and other ARM PCs). |
 | `...-setup-x86.exe`, `...-portable-x86.zip`, `...-x86.zip` | The same three for **32-bit Windows 10**. There, choose your own ffmpeg in **Helpers** for the best video qualities: none is built for it that ADM can check. |
-| `...-extension-chromium.zip` | The browser extension (Chrome, Edge, Brave, Opera, Vivaldi — and Firefox by hand): unzip this file and load it by hand, as the [User Guide](USER-GUIDE.md#the-browser-extension--how-downloads-are-caught) shows — or add the same extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp) or [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/mister-download-manager/) (the listings carry the original name). |
+| `...-extension-chromium.zip` | The browser extension (Chrome, Edge, Brave, Opera, Vivaldi — and Firefox by hand): unzip this file and load it by hand, as the [User Guide](USER-GUIDE.md#the-browser-extension--how-downloads-are-caught) shows. |
 
 The ARM64 and 32-bit files come with every release from 0.6.0; **Check for updates** keeps each
 copy on its own processor's files.

@@ -533,8 +533,7 @@ const STORE_CHROME = "https://chromewebstore.google.com/detail/mister-download-m
 // it updates from the store), and "other" (nothing to tell about it). `firefox`: Firefox's family
 // (Zen, LibreWolf, Waterfox), the others take the Chrome Web Store's.
 function installNote(self, firefox) {
-  if (!self || self.installType !== "development") return null;
-  return firefox
-    ? { text: tx("popup_by_hand_firefox"), link: tx("popup_store_firefox"), href: STORE_FIREFOX }
-    : { text: tx("popup_by_hand"), link: tx("popup_store_chrome"), href: STORE_CHROME };
+  // ADM is distributed by hand from its GitHub releases page; there is no store copy of ADM
+  // to point at, so the popup never shows the loaded-by-hand note.
+  return null;
 }

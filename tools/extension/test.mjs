@@ -6331,25 +6331,16 @@ const MP4 = (() => {
   const AMO = "https://addons.mozilla.org/firefox/addon/mister-download-manager/";
   const CWS = "https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp";
   const note = (installType, firefox) => JSON.parse(JSON.stringify(ctx.installNote({ installType }, firefox)));
-  assert.deepEqual(note("development", false), {
-    text: "This copy was loaded by hand and won't update itself.",
-    link: "Add it from the Chrome Web Store",
-    href: CWS,
-  });
-  assert.deepEqual(note("development", true), {
-    text: "This copy was loaded by hand: it won't update itself, and the browser removes it when it restarts.",
-    link: "Add it from addons.mozilla.org",
-    href: AMO,
-  });
-  for (const type of ["normal", "admin", "sideload", "other", undefined]) {
+  // ADM has no store copy: its extension is handed out from its GitHub releases, so even a
+  // copy loaded by hand ("development") gets no note, exactly like every other install type.
+  for (const type of ["development", "normal", "admin", "sideload", "other", undefined]) {
     for (const firefox of [false, true]) assert.equal(ctx.installNote({ installType: type }, firefox), null, `${type}, firefox ${firefox}`);
   }
   assert.equal(ctx.installNote(null, false), null, "no answer: nothing");
-  // The links are the ones the README and the website use.
+  // The README hands the extension out from the releases page, never from a store.
   const readme = readText("../../README.md");
-  const site = readText("../website/build.py");
-  assert.ok(readme.includes(AMO) && readme.includes(CWS), "the README's store links");
-  assert.ok(site.includes(`AMO = "${AMO}"`) && site.includes(`CWS = "${CWS}"`), "the website's store links");
+  assert.ok(!readme.includes(AMO) && !readme.includes(CWS), "the README has no store links");
+  assert.ok(readme.includes("extension-chromium.zip"), "the README names the extension zip");
 
   // popup.js' showInstall against a fake popup: what its line shows for each browser and answer.
   const popup = readText("../../extension/popup.js");
@@ -6365,8 +6356,8 @@ const MP4 = (() => {
     await run(ext, firefox, (id) => els[id], ctx.installNote);
     return els["by-hand"].hidden ? null : [els["by-hand-text"].textContent, els["by-hand-store"].textContent, els["by-hand-store"].href];
   };
-  assert.deepEqual(await shown({ firefox: false, self: { installType: "development" } }), [en.popup_by_hand.message, en.popup_store_chrome.message, CWS]);
-  assert.deepEqual(await shown({ firefox: true, self: { installType: "development" } }), [en.popup_by_hand_firefox.message, en.popup_store_firefox.message, AMO]);
+  assert.equal(await shown({ firefox: false, self: { installType: "development" } }), null, "Chromium loaded by hand: no note");
+  assert.equal(await shown({ firefox: true, self: { installType: "development" } }), null, "Firefox loaded by hand: no note");
   for (const installType of ["normal", "admin", "sideload", "other"]) {
     assert.equal(await shown({ firefox: false, self: { installType } }), null, `Chromium ${installType}`);
     assert.equal(await shown({ firefox: true, self: { installType } }), null, `Firefox ${installType}`);
@@ -6380,7 +6371,7 @@ const MP4 = (() => {
     const j = JSON.parse(readText(`../../extension/${m}`));
     assert.ok(![...(j.permissions || []), ...(j.optional_permissions || [])].includes("management"), `${m} asks no "management" permission`);
   }
-  ok("#1613 a copy loaded by hand says it won't update itself, with its store; the store's, a policy's or a sideloaded one says nothing");
+  ok("#1613 ADM's popup never shows a loaded-by-hand note: its extension comes from its GitHub releases, not a store");
 }
 
 // Another MDM's list cut to the popup's view as the app cuts its own (mdm_ipc RecentAnswer::of,

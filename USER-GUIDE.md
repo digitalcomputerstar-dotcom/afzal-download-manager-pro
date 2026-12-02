@@ -60,13 +60,10 @@ ADM is Windows-only; there are no Linux or macOS builds.
 
 ## The browser extension — how downloads are caught
 
-The extension connects your browser to ADM. ADM ships the original project's
-extension (same listing, same ID), so you can add it from the
-[Chrome Web Store](https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp)
-or [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/mister-download-manager/)
-— the store listings still carry the original *Mister Download Manager* name —
-or install it by hand, from the same Releases page as the app. The by-hand way
-takes two minutes:
+The extension connects your browser to ADM. ADM's extension is not on any
+store: it comes from the same Releases page as the app, and you install it by
+hand. It keeps the original project's extension ID, so it connects to ADM
+exactly as the store copy did. The by-hand way takes two minutes:
 
 1. Install ADM with the setup (above) — this installs the small helper the
    browser talks to.
