@@ -12,14 +12,14 @@ use crate::dialogs::{Outcome, window};
 use crate::winui::{self, ButtonKind, r};
 
 /// The repository: problem reports, releases, source, licences.
-pub const REPO: &str = "https://github.com/anefzaoui/misterdownloadmanager";
+pub const REPO: &str = "https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro";
 /// The creator's GitHub Sponsors page: Help → Support ADM, About's last line. The website, the
 /// extension's popup and the repository's Sponsor button (.github/FUNDING.yml) point there too.
 pub const SPONSORS: &str = "https://github.com/sponsors/anefzaoui";
-const LATEST: &str = "https://api.github.com/repos/anefzaoui/misterdownloadmanager/releases/latest";
+const LATEST: &str = "https://api.github.com/repos/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest";
 /// The repository on GitHub (`owner/name`): its release pages when GitHub's API refuses for its
 /// rate limit (#1337).
-const REPO_PATH: &str = "anefzaoui/misterdownloadmanager";
+const REPO_PATH: &str = "digitalcomputerstar-dotcom/afzal-download-manager-pro";
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 
 /// The version About shows: [`VERSION`], or on Android the package's own `versionName`, which a
@@ -1329,7 +1329,7 @@ impl TellFriend {
             crate::i18n::t(
                 "I download with Afzal Download Manager: fast, free, and it looks like the download manager you already know. {link}",
             ),
-            &[("link", SITE)],
+            &[("link", REPO)],
         )
     }
 
