@@ -416,8 +416,8 @@ Connection: close
 
     #[tokio::test]
     async fn a_release_file_is_taken_only_from_a_list_signed_by_mdm() {
-        let zip = "AfzalDownloadManager-9.9.9-x64.zip";
-        let setup = "AfzalDownloadManager-9.9.9-setup.exe";
+        let zip = "MisterDownloadManager-9.9.9-x64.zip";
+        let setup = "MisterDownloadManager-9.9.9-setup.exe";
         let assets = |base: &str| -> Vec<(String, String)> {
             ["SHA256SUMS.txt", "SHA256SUMS.txt.sig", zip, setup]
                 .iter()

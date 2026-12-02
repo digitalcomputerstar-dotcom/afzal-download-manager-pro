@@ -15,7 +15,7 @@ use crate::winui::{self, ButtonKind, r};
 pub const REPO: &str = "https://github.com/digitalcomputerstar-dotcom/afzal-download-manager-pro";
 /// ADM's support address: Help → Support ADM and About's last line open the mail program
 /// with this address (Digital Computer Star).
-pub const SUPPORT: &str = "mailto:muhammadafzal6032@gmail.com";
+pub const SUPPORT: &str = "mailto:digitalcomputerstar@gmail.com";
 const LATEST: &str = "https://api.github.com/repos/digitalcomputerstar-dotcom/afzal-download-manager-pro/releases/latest";
 /// The repository on GitHub (`owner/name`): its release pages when GitHub's API refuses for its
 /// rate limit (#1337).
